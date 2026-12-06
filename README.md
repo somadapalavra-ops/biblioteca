@@ -12,7 +12,7 @@ Cada obra traz o texto original em inglês e as traduções, capítulo por capí
 
 ## Comentários bíblicos (em tradução)
 
-Traduções para português e espanhol, feitas aos poucos (um trecho por noite), dos comentários clássicos de **Matthew Poole**, **John Gill** e **Albert Barnes**, que nunca foram publicados nessas línguas. Pasta `comentarios/<autor>/<língua>/<livro>.json`, versículo por versículo. Versículos já traduzidos: Poole 6180, Gill 6827, Barnes 2176.
+Traduções para português e espanhol, feitas aos poucos (um trecho por noite), dos comentários clássicos de **Matthew Poole**, **John Gill** e **Albert Barnes**, que nunca foram publicados nessas línguas. Pasta `comentarios/<autor>/<língua>/<livro>.json`, versículo por versículo. Versículos já traduzidos: Poole 7254, Gill 8061, Barnes 2435.
 
 ## Léxico grego e hebraico (em tradução)
 
