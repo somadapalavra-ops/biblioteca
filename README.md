@@ -18,6 +18,14 @@ Traduções para português e espanhol, feitas aos poucos (um trecho por noite),
 
 Tradução do léxico do [STEPBible](https://www.stepbible.org) (Tyndale House, Cambridge; CC BY 4.0), com os sentidos numerados de cada palavra, organizada pelos números de Strong. Pasta `lexico/<língua>/lexico.json`. Verbetes já traduzidos: 16973.
 
+## Dicionários bíblicos
+
+| Dicionário | Verbetes em português | Pasta |
+|---|---|---|
+| M. G. Easton, *Illustrated Bible Dictionary* (1897) | 3964 (completo) | [dicionarios/easton](dicionarios/easton/) |
+
+Um arquivo Markdown por letra (`pt/A.md`, `en/A.md`…) e um JSON com todos os verbetes (`pt/easton.pt.json`). As referências bíblicas aparecem com os nomes dos livros em português. O *Smith's Bible Dictionary* (1863) está em tradução.
+
 ## Como usar
 
 As traduções estão sob a licença **[Creative Commons Atribuição 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**. Você pode copiar, imprimir, distribuir, adaptar e usar em igrejas, estudos, sites e livros, inclusive com fins comerciais, desde que dê o crédito:
