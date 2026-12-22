@@ -1556,6 +1556,10 @@ Filho de Belá, filho de Benjamim segundo (1 Crônicas 7:7)
 
 ## Ezequias
 
+(força de Jeová), um daqueles que selaram a aliança com Neemias. (Neemias 10:17) (410 a.C.)
+
+## Ezequias
+
 (a força de Jeová).
 
 Décimo segundo rei de Judá, filho do apóstata Acaz e de Abi ou Abias, subiu ao trono com a idade de 25 anos, em 726 a.C. Ezequias foi um dos três reis mais perfeitos de Judá. (2 Reis 18:5) Eclesiástico 49:4. Seu primeiro ato foi purificar, reparar e reabrir o templo com esplêndidos sacrifícios e cerimonial perfeito. Destruiu também uma serpente de bronze, que se diz ter sido a que Moisés usou na cura milagrosa dos israelitas, (Números 21:9) e que havia se tornado objeto de adoração. Quando o reino de Israel havia caído, Ezequias convidou os habitantes dispersos para uma Páscoa peculiar, que se prolongou pelo período sem precedentes de catorze dias.
@@ -1565,10 +1569,6 @@ Décimo segundo rei de Judá, filho do apóstata Acaz e de Abi ou Abias, subiu a
 O profeta mal havia saído do palácio quando recebeu ordem de voltar e prometer ao rei recuperação imediata e mais quinze anos de vida. (2 Reis 20:4) Uma embaixada vinda da Babilônia, ostensivamente para cumprimentar Ezequias por sua convalescença, mas na realidade para formar uma aliança entre as duas potências, é recebida favoravelmente pelo rei, que lhes mostra os tesouros que havia acumulado. Por isso Isaías prediz o castigo que sobrevirá à sua casa. (2 Reis 20:17) As duas invasões de Senaqueribe ocupam a maior parte dos registros das Escrituras a respeito do reinado de Ezequias. A primeira delas ocorreu no terceiro ano de Senaqueribe, 702 a.C., e ocupa apenas três versículos.
 
 (2 Reis 18:13-16) Quanto ao início da segunda invasão, temos todos os detalhes em (2 Reis 18:17) e seguintes; 2 Crônicas 32:9 e seguintes; Isaías 36:1 ... Senaqueribe enviou contra Jerusalém um exército sob o comando de dois oficiais e de seu copeiro, o orador Rabsaqué, com uma intimação blasfema e insultuosa para que se rendessem; mas Isaías garante ao rei que não precisa temer, prometendo dispersar o inimigo. (2 Reis 19:6,7) Assim, naquela noite “o anjo do Senhor saiu e feriu no arraial dos assírios cento e oitenta e cinco mil”. Ezequias só viveu para desfrutar por cerca de um ano mais a paz e a glória que tão bem merecera. Dormiu com seus pais depois de um reinado de vinte e nove anos, no 56.º ano de sua idade, em 697 a.C.
-
-## Ezequias
-
-(força de Jeová), um daqueles que selaram a aliança com Neemias. (Neemias 10:17) (410 a.C.)
 
 ## Ezequiel
 

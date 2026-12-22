@@ -198,13 +198,13 @@ o oitavo dos 24 turnos ou classes em que os sacerdotes eram divididos para servi
 
 (frutos verdes). [Mês]
 
-## Abidã
-
-(pai do juiz), chefe da tribo de Benjamim na época do Êxodo. (1491 a.C.) (Números 1:11; 2:22; 7:60,65; 10:24)
-
 ## Abida
 
 (pai do conhecimento), um filho de Midiã. (Gênesis 25:4; 1 Crônicas 1:33)
+
+## Abidã
+
+(pai do juiz), chefe da tribo de Benjamim na época do Êxodo. (1491 a.C.) (Números 1:11; 2:22; 7:60,65; 10:24)
 
 ## Abiel
 
@@ -2514,11 +2514,11 @@ terceiro filho de Hamã. (Ester 9:7)
 
 ## Asquelom
 
-[Asquelom]
+nos Apócrifos Ascalom (migração), uma das cinco cidades dos filisteus, (Josué 113:3; 1 Samuel 6:17) um porto marítimo no Mediterrâneo, 10 milhas ao norte de Gaza. Sansão desceu de Timna até Asquelom. (Juízes 14:19) Nos tempos pós-bíblicos Asquelom alcançou considerável importância. Perto da cidade ficavam o templo e o lago sagrado de Derceto, a Vênus síria. O solo ao redor destacava-se pela fertilidade. Asquelom teve papel memorável nas lutas das Cruzadas.
 
 ## Asquelom
 
-nos Apócrifos Ascalom (migração), uma das cinco cidades dos filisteus, (Josué 113:3; 1 Samuel 6:17) um porto marítimo no Mediterrâneo, 10 milhas ao norte de Gaza. Sansão desceu de Timna até Asquelom. (Juízes 14:19) Nos tempos pós-bíblicos Asquelom alcançou considerável importância. Perto da cidade ficavam o templo e o lago sagrado de Derceto, a Vênus síria. O solo ao redor destacava-se pela fertilidade. Asquelom teve papel memorável nas lutas das Cruzadas.
+[Asquelom]
 
 ## Asquelonitas, Os
 
@@ -3004,13 +3004,13 @@ Mãe do rei Josafá. (1 Reis 22:42; 2 Crônicas 20:31) (950 a.C.)
 
 ## Azur
 
+(aquele que ajuda), um dos chefes do povo que assinaram a aliança com Neemias. (Neemias 10:17) (410 a.C.) O nome é provavelmente o de uma família e, em hebraico, é o mesmo que em outros lugares aparece como Azur.
+
+## Azur
+
 propriamente Az’zur (aquele que auxilia)
 
 Um benjamita de Gibeom, pai do falso profeta Hananias. (Jeremias 28:1)
 
 Pai de Jazanias, um dos príncipes do povo contra os quais Ezequiel recebeu ordem de profetizar. (Ezequiel 11:1)
-
-## Azur
-
-(aquele que ajuda), um dos chefes do povo que assinaram a aliança com Neemias. (Neemias 10:17) (410 a.C.) O nome é provavelmente o de uma família e, em hebraico, é o mesmo que em outros lugares aparece como Azur.
 

@@ -636,11 +636,11 @@ nome composto de sárdio e ônix, duas pedras preciosas, variedades de calcedôn
 
 ## Sarom
 
-o distrito em que se situava Lida, apenas em (Atos 9:35); o Sarom do Antigo Testamento. [Sarom]
+(uma planície), um distrito da Terra Santa ocasionalmente mencionado na Bíblia. (1 Crônicas 5:16; Isaías 33:9) Em (Atos 9:35) é chamado Sarom. O nome traz em cada ocorrência, com uma única exceção, (1 Crônicas 5:16) o artigo definido; parece, portanto, que “o Sarom” era uma região bem definida e familiar aos israelitas. Trata-se daquela faixa ampla e fértil de terra situada entre as montanhas da parte central da Terra Santa e o Mediterrâneo — a continuação setentrional da Sefelá. [Palestina] O Sarom de (2 Crônicas 5:16), ao qual já se fez alusão, distingue-se da planície ocidental por não trazer o artigo ligado ao nome, como o outro invariavelmente traz. Também fica evidente pela própria passagem que era alguma região a leste do Jordão, nas vizinhanças de Gileade e Basã. O nome não foi encontrado naquela direção.
 
 ## Sarom
 
-(uma planície), um distrito da Terra Santa ocasionalmente mencionado na Bíblia. (1 Crônicas 5:16; Isaías 33:9) Em (Atos 9:35) é chamado Sarom. O nome traz em cada ocorrência, com uma única exceção, (1 Crônicas 5:16) o artigo definido; parece, portanto, que “o Sarom” era uma região bem definida e familiar aos israelitas. Trata-se daquela faixa ampla e fértil de terra situada entre as montanhas da parte central da Terra Santa e o Mediterrâneo — a continuação setentrional da Sefelá. [Palestina] O Sarom de (2 Crônicas 5:16), ao qual já se fez alusão, distingue-se da planície ocidental por não trazer o artigo ligado ao nome, como o outro invariavelmente traz. Também fica evidente pela própria passagem que era alguma região a leste do Jordão, nas vizinhanças de Gileade e Basã. O nome não foi encontrado naquela direção.
+o distrito em que se situava Lida, apenas em (Atos 9:35); o Sarom do Antigo Testamento. [Sarom]
 
 ## Saronita
 
@@ -920,6 +920,10 @@ Monte Seir, lugar inteiramente diferente do anterior; um dos marcos na fronteira
 
 (a peluda/frondosa), lugar para onde Eúde fugiu após assassinar Eglom. (Juízes 3:26,27) Ficava no “Monte Efraim”, ver. 27, talvez uma continuação das mesmas colinas arborizadas e escarpadas que se estendiam tanto para o sul a ponto de entrarem no território de Judá, (Josué 15:10) (É provavelmente o mesmo lugar que Monte, Monte, Montanha Seir, 2.)
 
+## Sela
+
+(a rocha), (2 Reis 14:7; Isaías 16:1) assim traduzida na Versão Autorizada em Juízes, cidade mais tarde (2 Crônicas 25:12) provavelmente conhecida como Petra, cujas ruínas se encontram a cerca de dois dias de viagem ao norte da extremidade do Golfo de Ácaba e três ou quatro ao sul de Jericó, aproximadamente a meio caminho entre a extremidade sul do Mar Morto e a extremidade norte do Golfo de Ácaba. Ficava no meio do Monte Seir, nas vizinhanças do Monte Hor, e portanto em território edomita, tomada por Amazias e chamada Jocteel. No final do século IV a.C., aparece como a sede dos nabateus, que resistiram com êxito aos ataques de Antígono. Por volta de 70 a.C., Petra aparece como residência dos príncipes árabes chamados Aretas. Foi submetida ao império romano por Trajano. A cidade de Petra situava-se, embora em grande altitude, em uma depressão de três quartos de milha de comprimento e de 800 a 1500 pés de largura, cercada por penhascos montanhosos e acessível apenas por um desfiladeiro estreito, através do qual, e atravessando o sítio da cidade, serpenteia o rio. Há extensas ruínas em Petra de época romana, frequentemente descritas por viajantes modernos.
+
 ## Selá
 
 Esta palavra, encontrada apenas nos livros poéticos do Antigo Testamento, ocorre setenta e uma vezes nos Salmos e três vezes em Habacuque. É provavelmente um termo que tinha um significado na nomenclatura musical dos hebreus, embora qual tenha sido esse significado seja hoje matéria de pura conjectura. (Gesenius, Ewald e outros pensam que tem aproximadamente o mesmo sentido que o nosso interlúdio — uma pausa nas vozes que cantam, enquanto os instrumentos tocam sozinhos.)
@@ -931,10 +935,6 @@ Esta palavra, encontrada apenas nos livros poéticos do Antigo Testamento, ocorr
 O filho mais novo de Judá. (Gênesis 38:5,11,14,26; 46:10; Números 26:20; 1 Crônicas 2:3; 4:21) (antes de 1706 a.C.)
 
 A forma correta do nome de Salá. (1 Crônicas 1:18,24)
-
-## Sela
-
-(a rocha), (2 Reis 14:7; Isaías 16:1) assim traduzida na Versão Autorizada em Juízes, cidade mais tarde (2 Crônicas 25:12) provavelmente conhecida como Petra, cujas ruínas se encontram a cerca de dois dias de viagem ao norte da extremidade do Golfo de Ácaba e três ou quatro ao sul de Jericó, aproximadamente a meio caminho entre a extremidade sul do Mar Morto e a extremidade norte do Golfo de Ácaba. Ficava no meio do Monte Seir, nas vizinhanças do Monte Hor, e portanto em território edomita, tomada por Amazias e chamada Jocteel. No final do século IV a.C., aparece como a sede dos nabateus, que resistiram com êxito aos ataques de Antígono. Por volta de 70 a.C., Petra aparece como residência dos príncipes árabes chamados Aretas. Foi submetida ao império romano por Trajano. A cidade de Petra situava-se, embora em grande altitude, em uma depressão de três quartos de milha de comprimento e de 800 a 1500 pés de largura, cercada por penhascos montanhosos e acessível apenas por um desfiladeiro estreito, através do qual, e atravessando o sítio da cidade, serpenteia o rio. Há extensas ruínas em Petra de época romana, frequentemente descritas por viajantes modernos.
 
 ## Sela-Hamalecote
 

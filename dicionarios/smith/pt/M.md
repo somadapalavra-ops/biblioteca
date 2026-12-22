@@ -862,11 +862,11 @@ A Media Magna situava-se ao sul e a leste de Atropatene. Continha grande parte d
 
 ## Meetabel
 
-(favorecida por Deus), filha de Matrede e esposa de Hadade, rei de Edom. (Gênesis 36:39)
+(favorecido por Deus), outra forma menos correta de Meetabel. Ancestral do profeta Semaías, que foi subornado contra Neemias por Tobias e Sambalate. (Neemias 6:10)
 
 ## Meetabel
 
-(favorecido por Deus), outra forma menos correta de Meetabel. Ancestral do profeta Semaías, que foi subornado contra Neemias por Tobias e Sambalate. (Neemias 6:10)
+(favorecida por Deus), filha de Matrede e esposa de Hadade, rei de Edom. (Gênesis 36:39)
 
 ## Mefaate
 

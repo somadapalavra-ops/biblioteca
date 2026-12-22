@@ -708,11 +708,11 @@ Lugar na Judeia, aparentemente não muito longe de Jerusalém. 1 Mac. 9:4.
 
 ## Berenice
 
-[Berenice]
+(portadora de vitória), a filha mais velha de Herodes Agripa I. (Atos 12:1) etc. Casou-se primeiro com seu tio Herodes, rei de Cálcis, e após a morte dele (48 d.C.) viveu sob circunstâncias de grande suspeita com seu próprio irmão, Agripa II, em companhia de quem é mencionada (Atos 25:13,23; 26:30) como tendo visitado Festo por ocasião de sua nomeação como procurador da Judeia.
 
 ## Berenice
 
-(portadora de vitória), a filha mais velha de Herodes Agripa I. (Atos 12:1) etc. Casou-se primeiro com seu tio Herodes, rei de Cálcis, e após a morte dele (48 d.C.) viveu sob circunstâncias de grande suspeita com seu próprio irmão, Agripa II, em companhia de quem é mencionada (Atos 25:13,23; 26:30) como tendo visitado Festo por ocasião de sua nomeação como procurador da Judeia.
+[Berenice]
 
 ## Berequias
 

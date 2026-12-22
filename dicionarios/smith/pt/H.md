@@ -6,11 +6,11 @@
 
 ## Habacuque
 
-A obra é composta por três capítulos, no primeiro dos quais o autor prenuncia a invasão da Judéia pelos caldeus, e no segundo, profetiza a ruína dos caldeus. A obra se conclui com o magnífico salmo do capítulo 3, uma composição incomparável pela ousadia de sua concepção, pela sublimidade de seus pensamentos e pela grandiosidade de sua linguagem.
+(abraço), o oitavo em ordem entre os pequenos profetas. Sobre os fatos da vida do profeta, não temos informações precisas. Ele provavelmente viveu por volta do décimo segundo ou décimo terceiro ano do reinado de Josias, por volta de 630 ou 629 a.C.
 
 ## Habacuque
 
-(abraço), o oitavo em ordem entre os pequenos profetas. Sobre os fatos da vida do profeta, não temos informações precisas. Ele provavelmente viveu por volta do décimo segundo ou décimo terceiro ano do reinado de Josias, por volta de 630 ou 629 a.C.
+A obra é composta por três capítulos, no primeiro dos quais o autor prenuncia a invasão da Judéia pelos caldeus, e no segundo, profetiza a ruína dos caldeus. A obra se conclui com o magnífico salmo do capítulo 3, uma composição incomparável pela ousadia de sua concepção, pela sublimidade de seus pensamentos e pela grandiosidade de sua linguagem.
 
 ## Habaías
 
@@ -342,11 +342,11 @@ lugar no Egito mencionado apenas em (Isaías 30:4) Pensamos que a Paráfrase Cal
 
 ## Haniel
 
-(o favor de Deus), filho de Éfode e príncipe de Manassés. (Números 34:23)
+(graça de Deus), um dos filhos de Ula, da tribo de Aser. (1 Crônicas 7:39)
 
 ## Haniel
 
-(graça de Deus), um dos filhos de Ula, da tribo de Aser. (1 Crônicas 7:39)
+(o favor de Deus), filho de Éfode e príncipe de Manassés. (Números 34:23)
 
 ## Hanoque
 
@@ -954,7 +954,7 @@ pessoa mencionada por São Paulo na última de todas as suas epístolas, (2 Tim�
 
 Propriamente “os Hermons”, em referência aos três cumes do Monte Hermom. (Salmos 42:6) (Salmos 42:7).
 
-## Herodes Antipas
+## Herodes
 
 (heróico). Esta família, embora de origem idumeia e, portanto, diferente em termos de raça, era judaica em sua fé. I. HERODES, O GRANDE, era o segundo filho de Antípater, um idumeu, que foi nomeado procurador da Judeia por Júlio César, em 47 a.C. Imediatamente após a ascensão de seu pai, quando tinha apenas quinze anos, ele recebeu o governo da Galileia e, pouco depois, o de Coelo-Síria. Embora Josefo diga que ele tinha 15 anos nessa época, é geralmente aceito que houve algum erro, já que ele viveu até os 69 ou 70 anos e morreu em 4 a.C.; portanto, ele deveria ter 25 anos nessa época. — N. do Ed.). Em 41 a.C., ele foi nomeado tetrarca da Judeia por Antônio.
 

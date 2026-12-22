@@ -356,10 +356,6 @@ A arte do fundidor (refinador) era essencial ao trabalho com metais preciosos. C
 
 ## Reis
 
-de Judá e de Israel. Para a lista, ver tabela no final deste volume.
-
-## Reis
-
 Originalmente, existia apenas um livro no cânon hebraico. A partir da Septuaginta (LXX) e da Vulgata, os terceiros e quartos livros de Reis (sendo os livros de Samuel o primeiro e o segundo). É importante lembrar que a divisão entre os livros de Reis e Samuel é igualmente artificial, e, na verdade, os livros históricos que começam com Juízes e terminam com 2 Reis apresentam a aparência de uma única obra, oferecendo uma história contínua de Israel desde o tempo de Josué até a morte de Joaquim. Os livros de Reis contêm a história desde a morte de Davi e a ascensão de Salomão até a destruição do reino de Judá e a devastação de Jerusalém, com uma nota adicional sobre um evento que ocorreu após um intervalo de vinte e seis anos: a libertação de Joaquim de sua prisão em Babilônia, e uma extensão ainda maior até a morte de Joaquim, cuja data é desconhecida, mas que provavelmente ocorreu logo após sua libertação.
 
 Portanto, a história abrange todo o período da monarquia israelita, excluindo os reinados de Saul e Davi. Quanto aos assuntos das nações estrangeiras e a relação de Israel com elas, as informações históricas presentes nesses livros, embora escassas nos primeiros tempos, são extremamente valiosas e estão em notável consonância com as informações mais recentes sobre a história profana da época. Uma ajuda fundamental para a compreensão correta da história nesses livros e para a complementação de seu esboço, pode ser encontrada nos profetas, especialmente em Isaías e Jeremias. Época em que foram escritos: eles foram, sem dúvida, escritos durante o período do cativeiro, provavelmente após o vigésimo sexto ano.
@@ -367,6 +363,10 @@ Portanto, a história abrange todo o período da monarquia israelita, excluindo 
 Autoria: em relação à autoria dos livros, poucas dificuldades surgem. A tradição judaica que os atribui a Jeremias é corroborada por fortes evidências internas, além da linguagem utilizada. Fontes de informação: existia uma série regular de anais oficiais tanto do reino de Judá quanto do reino de Israel, que abrangia todo o período compreendido nos livros de Reis, ou pelo menos até o fim do reinado de Jeoaquim (2 Reis 24:5). Esses anais são constantemente citados por nome como "o livro dos atos de Salomão" (1 Reis 11:41) e, após Salomão, "o livro das Crônicas dos Reis de Judá" ou de Israel (por exemplo, 1 Reis 14:29; 15:7; 16:5, 14, 20; 2 Reis 10:34; 24:5, etc.); e é evidente que o autor de Reis os tinha ambos diante de si enquanto elaborava sua história, na qual os reinados dos dois reinos são harmonizados e esses anais são constantemente referenciados.
 
 Além desses anais nacionais, também existiam, na época em que os livros de Reis foram compilados, obras separadas dos vários profetas que viveram em Judá e Israel. Autoridade: sua autoridade canônica nunca foi questionada, sendo desnecessário apresentar os testemunhos de sua autenticidade que podem ser encontrados em Josefo, Eusébio, Jerônimo, Agostinho, etc. Eles são considerados entre os profetas, na divisão tripla das Escrituras Sagradas; uma posição que está de acordo com a suposição de que foram compilados por Jeremias e contêm os relatos dos diferentes profetas em sucessão. Eles são frequentemente citados por nosso Senhor e pelos apóstolos.
+
+## Reis
+
+de Judá e de Israel. Para a lista, ver tabela no final deste volume.
 
 ## Relógio de sol
 

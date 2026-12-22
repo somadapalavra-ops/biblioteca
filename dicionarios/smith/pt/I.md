@@ -432,11 +432,11 @@ Filho de Netanias; um verdadeiro prodígio de astúcia e vilania, cuja traição
 
 ## Ismaelita
 
-(descendente de Ismael). [Ismael]
+(1 Crônicas 2:17) e Ismaelitas (descendentes de Ismael), (Gênesis 37:25,27,28; 39:1) a forma sob a qual os descendentes de Ismael aparecem em alguns lugares na Versão Autorizada.
 
 ## Ismaelita
 
-(1 Crônicas 2:17) e Ismaelitas (descendentes de Ismael), (Gênesis 37:25,27,28; 39:1) a forma sob a qual os descendentes de Ismael aparecem em alguns lugares na Versão Autorizada.
+(descendente de Ismael). [Ismael]
 
 ## Ismaías
 

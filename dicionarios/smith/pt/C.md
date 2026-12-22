@@ -144,11 +144,11 @@ um recipiente para cozinhar carne, tanto para uso cerimonial quanto doméstico. 
 
 ## Caldeus
 
-Parece que os caldeus (Kaldai ou Kaldi) eram nos tempos mais remotos apenas uma dentre muitas tribos cuxitas que habitavam a grande planície aluvial conhecida posteriormente como Caldeia ou Babilônia. Sua sede especial era provavelmente aquela porção meridional do país que conservou por tanto tempo o nome de Caldeia. Com o passar do tempo, à medida que os Kaldi cresceram em poder, seu nome prevaleceu gradualmente sobre os das demais tribos que habitavam o país; e na época do cativeiro judaico já começara a ser usado de modo geral para todos os habitantes da Babilônia. Parece que, embora tanto na Assíria quanto na Babilônia posterior prevalecesse o tipo de língua semítica para fins civis, o antigo dialeto cuxita foi mantido como língua erudita para a literatura científica e religiosa. Esta é sem dúvida a “cultura” e a “língua” a que se faz referência no livro de Daniel, (Daniel 1:4) Os caldeus eram na realidade a classe erudita; eram sacerdotes, magos ou astrônomos, e nessa última capacidade realizaram provavelmente descobertas de grande importância. Em tempos posteriores parecem ter degenerado em meros adivinhos.
+[Caldeus]
 
 ## Caldeus
 
-[Caldeus]
+Parece que os caldeus (Kaldai ou Kaldi) eram nos tempos mais remotos apenas uma dentre muitas tribos cuxitas que habitavam a grande planície aluvial conhecida posteriormente como Caldeia ou Babilônia. Sua sede especial era provavelmente aquela porção meridional do país que conservou por tanto tempo o nome de Caldeia. Com o passar do tempo, à medida que os Kaldi cresceram em poder, seu nome prevaleceu gradualmente sobre os das demais tribos que habitavam o país; e na época do cativeiro judaico já começara a ser usado de modo geral para todos os habitantes da Babilônia. Parece que, embora tanto na Assíria quanto na Babilônia posterior prevalecesse o tipo de língua semítica para fins civis, o antigo dialeto cuxita foi mantido como língua erudita para a literatura científica e religiosa. Esta é sem dúvida a “cultura” e a “língua” a que se faz referência no livro de Daniel, (Daniel 1:4) Os caldeus eram na realidade a classe erudita; eram sacerdotes, magos ou astrônomos, e nessa última capacidade realizaram provavelmente descobertas de grande importância. Em tempos posteriores parecem ter degenerado em meros adivinhos.
 
 ## Calebe
 
@@ -592,11 +592,11 @@ Como o grande calor do clima na Palestina e em outros países de situação seme
 
 ## Celessíria
 
-[Celessíria]
+(Síria oca), o notável vale ou depressão que se estende entre o Líbano e o Antilíbano, por uma distância de quase cem milhas. A única menção à região como faixa separada de território contida nas Escrituras judaicas é provavelmente a de (Amós 1:5), onde “os habitantes da planície de Áven” são ameaçados em conjunto com os de Damasco. A palavra é grafada na Versão Autorizada como CELO-SYRIA.
 
 ## Celessíria
 
-(Síria oca), o notável vale ou depressão que se estende entre o Líbano e o Antilíbano, por uma distância de quase cem milhas. A única menção à região como faixa separada de território contida nas Escrituras judaicas é provavelmente a de (Amós 1:5), onde “os habitantes da planície de Áven” são ameaçados em conjunto com os de Damasco. A palavra é grafada na Versão Autorizada como CELO-SYRIA.
+[Celessíria]
 
 ## Cencreia
 

@@ -1840,15 +1840,15 @@ Filho de Nun, da tribo de Efraim. (1 Crônicas 7:27) (1530-1420 a.C.) Tinha quas
 
 ## Josué
 
+O livro recebeu esse nome em homenagem a Josué, filho de Nun, que é o personagem principal da obra. O livro pode ser considerado como composto por três partes:
+
+## Josué
+
 (cujo auxílio é Jeová; Auxílio de Jeová ou salvador). Sob esta forma é dado o nome de Josué em (Números 13:16) Apenas mais uma vez o nome aparece — como Jehosh’uah.
 
 ## Josué
 
 na genealogia de Efraim. (1 Crônicas 7:27)
-
-## Josué
-
-O livro recebeu esse nome em homenagem a Josué, filho de Nun, que é o personagem principal da obra. O livro pode ser considerado como composto por três partes:
 
 ## Jota
 
@@ -1962,11 +1962,11 @@ de ou pertencente aos judeus; epíteto aplicado às suas lendas rabínicas. (Tit
 
 ## Judas
 
-O autor provavelmente foi Judas, um dos irmãos de Jesus, tema do artigo anterior. Não existem dados que permitam determinar a data ou o local de sua escrita, mas estima-se que tenha sido produzido por volta do ano 65 d.C. O objetivo da epístola é claramente anunciado no versículo 3; a razão para essa exortação é apresentada no versículo.
+chamado também LEBEU e Tadeu, na Versão Autorizada “Judas, irmão de Tiago”, um dos doze apóstolos. O nome de Judas ocorre apenas uma vez na narrativa dos Evangelhos. (João 14:22; Mateus 10:3; Marcos 3:18; Lucas 6:16; João 14:22; Atos 1:13) Nada se sabe com certeza da história posterior do apóstolo. A tradição o associa à fundação da igreja em Edessa.
 
 ## Judas
 
-chamado também LEBEU e Tadeu, na Versão Autorizada “Judas, irmão de Tiago”, um dos doze apóstolos. O nome de Judas ocorre apenas uma vez na narrativa dos Evangelhos. (João 14:22; Mateus 10:3; Marcos 3:18; Lucas 6:16; João 14:22; Atos 1:13) Nada se sabe com certeza da história posterior do apóstolo. A tradição o associa à fundação da igreja em Edessa.
+O autor provavelmente foi Judas, um dos irmãos de Jesus, tema do artigo anterior. Não existem dados que permitam determinar a data ou o local de sua escrita, mas estima-se que tenha sido produzido por volta do ano 65 d.C. O objetivo da epístola é claramente anunciado no versículo 3; a razão para essa exortação é apresentada no versículo.
 
 ## Judas da Galileia
 
@@ -2030,11 +2030,11 @@ O camponês da Galileia ou da Judéia se viu responsável por quantias maiores d
 
 ## Judeia
 
-(o país da Judeia), a mesma palavra traduzida em outros lugares por Judá e Judeia. Ocorre várias vezes nos Apócrifos e no Novo Testamento, mas apenas uma vez no Antigo Testamento — (Daniel 5:13) Jewry chegou ao inglês através do francês normando e é de ocorrência frequente no inglês antigo.
+(de Judá), uma divisão territorial que sucedeu à destruição dos antigos limites das tribos de Israel e Judá em seus respectivos cativeiros. A palavra ocorre pela primeira vez em (Daniel 5:13), na Versão Autorizada “Jewry” (Judeia), e a primeira menção à “província da Judeia” está no livro de Esdras. (Esdras 5:8) Faz-se alusão a ela em (Neemias 11:3) (na Versão Autorizada, “Judá”). Nos livros apócrifos omite-se a palavra “província”, e por todo o decorrer deles e do Novo Testamento as expressões são “a terra da Judeia”, “Judeia”. Em sentido amplo e menos próprio, o termo Judeia estendia-se às vezes a toda a terra dos cananeus, seus antigos habitantes; e mesmo nos Evangelhos lemos sobre os confins da Judeia “além do Jordão”. (Mateus 19:1; Marcos 10:1) Judeia era, em linguagem estrita, o nome do terceiro distrito, a oeste do Jordão e ao sul de Samaria. Tornou-se parte da província romana da Síria após a deposição de Arquelau, etnarca da Judeia, em 6 d.C., e passou a ser governada por um procurador subordinado ao governador da Síria.
 
 ## Judeia
 
-(de Judá), uma divisão territorial que sucedeu à destruição dos antigos limites das tribos de Israel e Judá em seus respectivos cativeiros. A palavra ocorre pela primeira vez em (Daniel 5:13), na Versão Autorizada “Jewry” (Judeia), e a primeira menção à “província da Judeia” está no livro de Esdras. (Esdras 5:8) Faz-se alusão a ela em (Neemias 11:3) (na Versão Autorizada, “Judá”). Nos livros apócrifos omite-se a palavra “província”, e por todo o decorrer deles e do Novo Testamento as expressões são “a terra da Judeia”, “Judeia”. Em sentido amplo e menos próprio, o termo Judeia estendia-se às vezes a toda a terra dos cananeus, seus antigos habitantes; e mesmo nos Evangelhos lemos sobre os confins da Judeia “além do Jordão”. (Mateus 19:1; Marcos 10:1) Judeia era, em linguagem estrita, o nome do terceiro distrito, a oeste do Jordão e ao sul de Samaria. Tornou-se parte da província romana da Síria após a deposição de Arquelau, etnarca da Judeia, em 6 d.C., e passou a ser governada por um procurador subordinado ao governador da Síria.
+(o país da Judeia), a mesma palavra traduzida em outros lugares por Judá e Judeia. Ocorre várias vezes nos Apócrifos e no Novo Testamento, mas apenas uma vez no Antigo Testamento — (Daniel 5:13) Jewry chegou ao inglês através do francês normando e é de ocorrência frequente no inglês antigo.
 
 ## Judeu
 
@@ -2070,11 +2070,11 @@ O termo aplica-se também a certa extensão de terra (1 Samuel 14:14), equivalen
 
 ## Juízes
 
-O livro, do qual o livro de Rute fazia originalmente parte, contém uma história que vai desde Josué até Sansão. O livro pode ser dividido em duas partes:—
+Os juízes eram libertadores temporários e especiais, enviados por Deus para livrar os israelitas de seus opressores; não magistrados supremos que sucedessem à autoridade de Moisés e de Josué. Seu poder estendia-se apenas a porções do país, e alguns deles foram contemporâneos. Sua primeira obra era a de libertadores e líderes na guerra; depois administravam justiça ao povo, e sua autoridade supria a falta de um governo regular. Mesmo quando a administração de Samuel proporcionou algo semelhante a um governo estável ao sul, houve espaço para as façanhas irregulares de Sansão nas fronteiras dos filisteus; e Samuel por fim firmou sua autoridade como juiz e profeta, mas ainda como servo de Jeová, apenas para vê-la tão abusada por seus filhos que esgotou a paciência do povo, o qual finalmente exigiu um rei segundo o modelo das nações vizinhas. A seguir apresenta-se uma lista dos juízes, cuja história é dada em seus respectivos verbetes: — Primeira servidão, à Mesopotâmia — 8 anos. Primeiro juiz: Otniel, 40 anos. Segunda servidão, a Moabe — 18 anos. Segundo juiz: Eúde, 80 anos. Terceiro juiz: Sangar. — Terceira servidão, a Jabim e Sísera — 20 anos. Quarto juiz: Débora e Baraque, 40 anos. Quarta servidão, a Midiã — 7 anos. Quinto juiz: Gideão, 40 anos. Sexto juiz: Abimeleque, 3 anos. Sétimo juiz: Tola, 23 anos. Oitavo juiz: Jair, 22 anos. Quinta servidão, a Amom — 18 anos. Nono juiz: Jefté, 6 anos. Décimo juiz: Ibzã, 7 anos. Décimo primeiro juiz: Elom, 10 anos. Décimo segundo juiz: Abdom, 8 anos. Sexta servidão, aos filisteus — 40 anos. Décimo terceiro juiz: Sansão, 20 anos. Décimo quarto juiz: Eli, 40 anos. Décimo quinto juiz: Samuel. É muito provável que alguns deles tenham governado simultaneamente. Sobre a cronologia dos juízes, ver o artigo seguinte.
 
 ## Juízes
 
-Os juízes eram libertadores temporários e especiais, enviados por Deus para livrar os israelitas de seus opressores; não magistrados supremos que sucedessem à autoridade de Moisés e de Josué. Seu poder estendia-se apenas a porções do país, e alguns deles foram contemporâneos. Sua primeira obra era a de libertadores e líderes na guerra; depois administravam justiça ao povo, e sua autoridade supria a falta de um governo regular. Mesmo quando a administração de Samuel proporcionou algo semelhante a um governo estável ao sul, houve espaço para as façanhas irregulares de Sansão nas fronteiras dos filisteus; e Samuel por fim firmou sua autoridade como juiz e profeta, mas ainda como servo de Jeová, apenas para vê-la tão abusada por seus filhos que esgotou a paciência do povo, o qual finalmente exigiu um rei segundo o modelo das nações vizinhas. A seguir apresenta-se uma lista dos juízes, cuja história é dada em seus respectivos verbetes: — Primeira servidão, à Mesopotâmia — 8 anos. Primeiro juiz: Otniel, 40 anos. Segunda servidão, a Moabe — 18 anos. Segundo juiz: Eúde, 80 anos. Terceiro juiz: Sangar. — Terceira servidão, a Jabim e Sísera — 20 anos. Quarto juiz: Débora e Baraque, 40 anos. Quarta servidão, a Midiã — 7 anos. Quinto juiz: Gideão, 40 anos. Sexto juiz: Abimeleque, 3 anos. Sétimo juiz: Tola, 23 anos. Oitavo juiz: Jair, 22 anos. Quinta servidão, a Amom — 18 anos. Nono juiz: Jefté, 6 anos. Décimo juiz: Ibzã, 7 anos. Décimo primeiro juiz: Elom, 10 anos. Décimo segundo juiz: Abdom, 8 anos. Sexta servidão, aos filisteus — 40 anos. Décimo terceiro juiz: Sansão, 20 anos. Décimo quarto juiz: Eli, 40 anos. Décimo quinto juiz: Samuel. É muito provável que alguns deles tenham governado simultaneamente. Sobre a cronologia dos juízes, ver o artigo seguinte.
+O livro, do qual o livro de Rute fazia originalmente parte, contém uma história que vai desde Josué até Sansão. O livro pode ser dividido em duas partes:—
 
 ## Julgamento
 

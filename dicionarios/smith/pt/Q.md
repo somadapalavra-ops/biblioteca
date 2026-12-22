@@ -272,11 +272,11 @@ isto é, como na margem, as sepulturas da cobiça, estação dos israelitas no d
 
 ## Quinerete
 
-[Quinerete, Quinerete, Mar de]
+(1 Reis 15:20) Este era possivelmente o pequeno distrito cercado ao norte de Tiberíades e junto ao lago, posteriormente conhecido como “a planície de Genesaré”.
 
 ## Quinerete
 
-(1 Reis 15:20) Este era possivelmente o pequeno distrito cercado ao norte de Tiberíades e junto ao lago, posteriormente conhecido como “a planície de Genesaré”.
+[Quinerete, Quinerete, Mar de]
 
 ## Quinerete, Mar de
 

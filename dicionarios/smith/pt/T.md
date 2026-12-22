@@ -124,11 +124,11 @@ um dos doze apóstolos. (Mateus 10:3; Marcos 3:18) Pela comparação com o catá
 
 ## Tafnes
 
-rainha egípcia, esposa do Faraó que acolheu Hadade, o edomita, e lhe deu sua irmã em casamento. (1 Reis 11:18-20) (cerca de 1000 a.C.)
+uma cidade do Egito, mencionada no tempo dos profetas Jeremias e Ezequiel. O nome é evidentemente egípcio e assemelha-se muito ao da rainha egípcia Tafnes (Tahpenes). Era evidentemente uma cidade do Baixo Egito, próxima à fronteira oriental ou sobre ela. Quando Joanã e os outros capitães foram para o Egito, “chegaram a Tafnes”. (Jeremias 43:7) Os judeus no tempo de Jeremias permaneceram ali. (Jeremias 44:1) Era uma cidade importante, sendo mencionada duas vezes pelo último profeta junto com Nofe, ou Mênfis. (Jeremias 2:16; 46:14) Ali ficava uma casa do faraó Hofra, diante da qual Jeremias escondeu grandes pedras. (Jeremias 43:8-10)
 
 ## Tafnes
 
-uma cidade do Egito, mencionada no tempo dos profetas Jeremias e Ezequiel. O nome é evidentemente egípcio e assemelha-se muito ao da rainha egípcia Tafnes (Tahpenes). Era evidentemente uma cidade do Baixo Egito, próxima à fronteira oriental ou sobre ela. Quando Joanã e os outros capitães foram para o Egito, “chegaram a Tafnes”. (Jeremias 43:7) Os judeus no tempo de Jeremias permaneceram ali. (Jeremias 44:1) Era uma cidade importante, sendo mencionada duas vezes pelo último profeta junto com Nofe, ou Mênfis. (Jeremias 2:16; 46:14) Ali ficava uma casa do faraó Hofra, diante da qual Jeremias escondeu grandes pedras. (Jeremias 43:8-10)
+rainha egípcia, esposa do Faraó que acolheu Hadade, o edomita, e lhe deu sua irmã em casamento. (1 Reis 11:18-20) (cerca de 1000 a.C.)
 
 ## Tafom
 

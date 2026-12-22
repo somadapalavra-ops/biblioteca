@@ -84,15 +84,15 @@ Pessoa mencionada uma única vez — (2 Samuel 17:25) — ao indicar a filiaçã
 
 ## Naassom
 
+(encantador), filho de Aminadabe e príncipe dos filhos de Judá (como é intitulado na genealogia de Judá) (1 Crônicas 2:10) na época do primeiro recenseamento no deserto. (Êxodo 6:23; Números 1:7) etc. Sua irmã, Eliseba, foi esposa de Arão, e seu filho, Salmom, foi marido de Raabe após a tomada de Jericó. Morreu no deserto, segundo (Números 26:64,65) (antes de 1451 a.C.)
+
+## Naassom
+
 [Naassom]
 
 ## Naassom
 
 (encantador), a forma grega do nome Naassom. Apenas em (Mateus 1:4; Lucas 3:32).
-
-## Naassom
-
-(encantador), filho de Aminadabe e príncipe dos filhos de Judá (como é intitulado na genealogia de Judá) (1 Crônicas 2:10) na época do primeiro recenseamento no deserto. (Êxodo 6:23; Números 1:7) etc. Sua irmã, Eliseba, foi esposa de Arão, e seu filho, Salmom, foi marido de Raabe após a tomada de Jericó. Morreu no deserto, segundo (Números 26:64,65) (antes de 1451 a.C.)
 
 ## Naate
 
@@ -118,10 +118,6 @@ Um levita no reinado de Ezequias. (2 Crônicas 31:13) (725 a.C.)
 
 ## Nabucodonosor
 
-[Nabucodonosor]
-
-## Nabucodonosor
-
 (que Nebo proteja a coroa), foi o maior e mais poderoso dos reis da Babilônia. Seu nome é interpretado como "Nebo é o protetor contra a desgraça". Ele era filho e sucessor de Nabopalassar, o fundador do império babilônico. Durante o reinado de seu pai, Nabucodonosor liderou um exército contra Faraó-Necho, rei do Egito, derrotando-o em Carquemis, em 605 a.C., em uma grande batalha (Jeremias 46:2-12). Ele reconquistou a Coele-Síria, a Fenícia e a Palestina, tomou Jerusalém (Daniel 1:1,2) e avançou em direção ao Egito. Quando notícias o convocaram urgentemente de volta para a Babilônia, ele estava naquele país ou em suas fronteiras. Nabopalassar, após reinar por vinte e um anos, faleceu, e o trono ficou vago.
 
 Preocupado com a sucessão, Nabucodonosor retornou à capital, acompanhado apenas por suas tropas leves; atravessou o deserto, provavelmente por Tadmor ou Palmira, e chegou a Babilônia antes que qualquer distúrbio ocorresse, assumindo pacificamente seu reino em 604 a.C. Três anos após a primeira expedição de Nabucodonosor à Síria e à Palestina, a insatisfação voltou a se manifestar nessas regiões. Jeoaquim, que, embora inicialmente ameaçado de cativeiro (2 Crônicas 36:6), foi mantido no trono como vassalo babilônico, "rebelou-se" contra seu soberano após três anos de serviço, provavelmente confiando no apoio do Egito (2 Reis 24:1). Pouco depois, a Fenícia parece ter entrado em rebelião, e o monarca caldeu novamente liderou pessoalmente suas tropas, marchando primeiro contra Tiro.
@@ -135,6 +131,10 @@ Pode-se inferir dos textos proféticos e de Josefo que a conquista de Jerusalém
 Em seguida, ele prosseguiu fortalecendo e embelezando a cidade, que ele renovou por completo e cercou com várias linhas de fortificações, adicionando inclusive um novo bairro. Após concluir as muralhas e decorar os portões de forma magnífica, ele construiu um novo palácio. Nos jardins deste palácio, ele criou o famoso "jardim suspenso", que os gregos incluíram entre as sete maravilhas do mundo. No entanto, seus esforços não se limitaram à ornamentação e ao aprimoramento de sua capital. Em todo o império, em Borsippa, Sippara, Cutha, Chilmad, Duraba, Teredon e em muitos outros lugares, ele construiu ou reconstruiu cidades, restaurou templos, construiu cais, reservatórios, canais e aquedutos, em uma escala de grandeza e magnificência que supera tudo o que foi registrado na história, exceto talvez as construções de um ou dois dos maiores monarcas egípcios.
 
 A riqueza, a grandeza e a prosperidade geral de Nabucodonosor são claramente apresentadas no livro de Daniel. Próximo ao final de seu reinado, a glória de Nabucodonosor sofreu um eclipse temporário. Como punição por seu orgulho e vaidade, uma forma estranha de loucura foi enviada sobre ele, que os gregos chamavam de licantropia, na qual o indivíduo se imagina um animal e, abandonando a companhia dos homens, insiste em viver como um animal. (Daniel 4:33) (Esta estranha doença é considerada...)
+
+## Nabucodonosor
+
+[Nabucodonosor]
 
 ## Nacom, Eira de
 
