@@ -23,8 +23,9 @@ Tradução do léxico do [STEPBible](https://www.stepbible.org) (Tyndale House, 
 | Dicionário | Verbetes em português | Pasta |
 |---|---|---|
 | M. G. Easton, *Illustrated Bible Dictionary* (1897) | 3964 (completo) | [dicionarios/easton](dicionarios/easton/) |
+| William Smith, *Bible Dictionary* (1863) | 4561 (completo) | [dicionarios/smith](dicionarios/smith/) |
 
-Um arquivo Markdown por letra (`pt/A.md`, `en/A.md`…) e um JSON com todos os verbetes (`pt/easton.pt.json`). As referências bíblicas aparecem com os nomes dos livros em português. O *Smith's Bible Dictionary* (1863) está em tradução.
+Um arquivo Markdown por letra (`pt/A.md`, `en/A.md`…) e um JSON com todos os verbetes (`pt/easton.pt.json`, `pt/smith.pt.json`). As referências bíblicas aparecem com os nomes dos livros em português.
 
 ## Como usar
 
