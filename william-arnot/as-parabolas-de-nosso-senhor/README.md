@@ -4,7 +4,7 @@ Pastor escocês da Igreja Livre da Escócia. Trabalhou como jardineiro na juvent
 
 ## Português — As Parábolas de Nosso Senhor
 
-Em tradução: 18 de 31 capítulos.
+Livro completo: [PDF](pt/as-parabolas-de-nosso-senhor.pdf) · [EPUB](pt/as-parabolas-de-nosso-senhor.epub)
 
 0. [Como entender as parábolas de Jesus](pt/00-como-entender-as-parabolas-de-jesus.md)
 1. [A parábola do semeador](pt/01-a-parabola-do-semeador.md)
@@ -24,10 +24,23 @@ Em tradução: 18 de 31 capítulos.
 15. [A parábola da semente que cresce em segredo](pt/15-a-parabola-da-semente-que-cresce-em-segredo.md)
 16. [A parábola dos dois devedores](pt/16-a-parabola-dos-dois-devedores.md)
 17. [A parábola do bom samaritano](pt/17-a-parabola-do-bom-samaritano.md)
+18. [A parábola do amigo à meia-noite](pt/18-a-parabola-do-amigo-a-meia-noite.md)
+19. [A parábola do rico insensato](pt/19-a-parabola-do-rico-insensato.md)
+20. [A parábola da figueira estéril](pt/20-a-parabola-da-figueira-esteril.md)
+21. [A parábola da grande ceia](pt/21-a-parabola-da-grande-ceia.md)
+22. [A parábola da ovelha perdida](pt/22-a-parabola-da-ovelha-perdida.md)
+23. [A parábola da moeda perdida](pt/23-a-parabola-da-moeda-perdida.md)
+24. [A parábola do filho pródigo](pt/24-a-parabola-do-filho-prodigo.md)
+25. [A parábola do administrador infiel](pt/25-a-parabola-do-administrador-infiel.md)
+26. [O rico e Lázaro](pt/26-o-rico-e-lazaro.md)
+27. [A parábola dos servos inúteis](pt/27-a-parabola-dos-servos-inuteis.md)
+28. [A parábola da viúva e do juiz injusto](pt/28-a-parabola-da-viuva-e-do-juiz-injusto.md)
+29. [A parábola do fariseu e do publicano](pt/29-a-parabola-do-fariseu-e-do-publicano.md)
+30. [A parábola das dez minas](pt/30-a-parabola-das-dez-minas.md)
 
 ## English (original) — The Parables of Our Lord
 
-Em tradução: 18 de 31 capítulos.
+Livro completo: [PDF](en/the-parables-of-our-lord.pdf) · [EPUB](en/the-parables-of-our-lord.epub)
 
 0. [Introduction: How to Read the Parables](en/00-introduction-how-to-read-the-parables.md)
 1. [The Sower](en/01-the-sower.md)
@@ -47,4 +60,17 @@ Em tradução: 18 de 31 capítulos.
 15. [The Seed Growing Secretly](en/15-the-seed-growing-secretly.md)
 16. [The Two Debtors](en/16-the-two-debtors.md)
 17. [The Good Samaritan](en/17-the-good-samaritan.md)
+18. [The Friend at Midnight](en/18-the-friend-at-midnight.md)
+19. [The Rich Fool](en/19-the-rich-fool.md)
+20. [The Barren Fig-Tree](en/20-the-barren-fig-tree.md)
+21. [The Excuses: The Great Supper](en/21-the-excuses-the-great-supper.md)
+22. [The Lost Sheep](en/22-the-lost-sheep.md)
+23. [The Lost Coin](en/23-the-lost-coin.md)
+24. [The Prodigal Son](en/24-the-prodigal-son.md)
+25. [The Prudent Steward](en/25-the-prudent-steward.md)
+26. [The Rich Man and Lazarus](en/26-the-rich-man-and-lazarus.md)
+27. [Unprofitable Servants](en/27-unprofitable-servants.md)
+28. [The Importunate Widow](en/28-the-importunate-widow.md)
+29. [The Pharisee and the Publican](en/29-the-pharisee-and-the-publican.md)
+30. [The Servants and the Pounds](en/30-the-servants-and-the-pounds.md)
 

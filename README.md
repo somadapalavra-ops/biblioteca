@@ -8,7 +8,7 @@ Cada obra traz o texto original em inglês e as traduções, capítulo por capí
 
 | Autor | Obra | Capítulos |
 |---|---|---|
-| William Arnot | [As Parábolas de Nosso Senhor](william-arnot/as-parabolas-de-nosso-senhor/) | 18 de 31 (em tradução) |
+| William Arnot | [As Parábolas de Nosso Senhor](william-arnot/as-parabolas-de-nosso-senhor/) | 31 |
 | A. W. Pink | [Os Atributos de Deus](a-w-pink/os-atributos-de-deus/) | 25 |
 
 ## Comentários bíblicos (em tradução)
