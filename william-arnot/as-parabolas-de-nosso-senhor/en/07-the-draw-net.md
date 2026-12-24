@@ -114,10 +114,10 @@ Christi Blut und Gerechtigkeit,
 Das ist mein Schmuck und Ehrenkleid;
 Damit will ich vor Gott besteh’n
 Und zu der Himmelsfreud’ eingeh’n.
-Hilf, Gott, dass yeder kommen mag,
-Wo tausend Yahr’ ist wie ein Tag:
+Hilf, Gott, dass jeder kommen mag,
+Wo tausend Jahr’ ist wie ein Tag:
 Vor dem Ort uns, O Gott, bewahr’,
-Wo ein Tag ist wie tausend Yahr’!
+Wo ein Tag ist wie tausend Jahr’!
 
 Christ’s blood and righteousness
 Shall be the marriage-dress,

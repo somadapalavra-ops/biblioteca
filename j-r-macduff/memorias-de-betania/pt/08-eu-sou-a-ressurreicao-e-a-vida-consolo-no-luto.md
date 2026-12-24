@@ -1,0 +1,37 @@
+# Eu sou a ressurreição e a vida: consolo no luto
+
+*A promessa feita a Marta vale para todos os enlutados. A ressurreição do próprio Jesus prova que a expiação foi aceita e garante vida eterna a quem crê nele.*
+
+As palavras chorosas de Marta recebem agora um consolo sublime.
+
+“*Teu irmão há de ressuscitar.*” É a primeira vez que o seu Senhor fala. Ela ouve agora, mais uma vez, aquele tom de voz tão bem lembrado, que tinha escutado pela última vez quando a vida era toda luz e o seu lar, todo felicidade.
+
+É o mesmo consolo que ainda hoje chega de mansinho, como música celestial, ao coração ferido, quando todas as cordas da alegria terrena param de vibrar. E é apropriado também que seja *Jesus* quem o pronuncie. Só ele está qualificado para isso. As palavras ditas à enlutada de Betânia são palavras compradas pela sua própria obra de expiação. “O teu irmão, a tua irmã, o teu amigo há de ressuscitar!”
+
+Esse breve oráculo de consolo foi dirigido, em primeiro lugar, especialmente a Marta. Sem dúvida, referia-se antes de tudo ao imenso milagre que estava para se realizar. Mas havia mais corações a consolar e almas a animar além de uma só; aquele Salvador todo-poderoso tinha diante dos olhos, naquele momento, multidões de outros enlutados; miríades e miríades de espíritos doloridos e sangrando que não podiam, como a mulher que chorava em Betânia, correr até a sua presença visível em busca de consolo e paz. Por isso, por amor deles, ele amplia o consolo sublime e elevado que está dando a *ela*. E, com palavras cujos ecos de esperança e alegria atravessaram todos os tempos, ele exclama: “Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá; e todo aquele que vive e crê em mim nunca morrerá!”
+
+Se Betânia não tivesse deixado nenhuma outra “memória” além *desta*, como o seu nome teria sido guardado com perfume em santa lembrança! Na verdade, esses dois breves versículos são como maçãs de ouro em salvas de prata. “*Jesus, a Ressurreição e a Vida.*” Vencendo ele mesmo a morte, ele a venceu pelo seu povo, abrindo o reino dos céus a todos os que creem.
+
+Toda a grandeza daquela declaração em Betânia não podia ser percebida por aquela a quem foi primeiro dirigida. A morte e a ressurreição dele ainda eram, mesmo para os discípulos mais próximos, um profundo mistério. Mal podia sonhar aquele espírito trêmulo, que agora contemplava com os olhos cheios de lágrimas o seu Senhor vivo, que dentro de poucos dias o túmulo haveria de prender também a ele como cativo, e que anjos da guarda haveriam de proclamar palavras que naquele momento teriam soado como puro enigma e estranheza: “O Senhor ressuscitou!” Conosco é diferente. O grande feito já foi consumado. “Cristo morreu; ou antes, ressuscitou!” A ressurreição de Lázaro, o seu retorno à vida, foi um ato maravilhoso, mas foi apenas o reacender de uma pequena estrela que tinha deixado de cintilar no firmamento. Mais uma semana, e Marta veria o grande Sol de todo ser passando por um eclipse; num momento misterioso, velado e envolto em trevas e sangue; e então, de repente, surgindo como um noivo que sai do seu quarto, para brilhar como o centro vivo e luminoso de milhões de resgatados!
+
+Cristãos! Podemos agora nos virar para lá e ver este grande espetáculo: a morte fechando os lábios do Senhor da vida; um túmulo emprestado guardando o corpo sem vida do Criador de todos os mundos! Vai a morte segurar essa presa? Vai o túmulo manter em sombria custódia aquele corpo sem mancha? Vai o templo vivo ficar ali como uma ruína sem glória, como outros destroços mortais que se desfazem? Da resposta dependia a questão da nossa vida eterna ou da nossa morte eterna! Se a morte conseguir acorrentar a ilustre Vítima, as nossas esperanças de vida eterna se vão para sempre. Em vão se esperaria que aqueles portais sombrios voltassem a se abrir para os filhos da humanidade caída. Ele entrou ali como o Fiador e Salvador deles. Se a sua fiança for aceita, se ele cumprir e satisfizer todas as exigências de uma lei ultrajada, as portas da lúgubre prisão vão se abrir, e têm de se abrir. Se, por outro lado, houver alguma falha ou deficiência na sua pessoa ou na sua obra como o Parente-Redentor, então nenhum poder poderá quebrar as correntes que o prendem; o túmulo se recusará a entregar o que tem sob guarda; as esperanças do seu povo terão de morrer junto com ele! O Gólgota terá de se tornar o túmulo das esperanças de um mundo!
+
+Mas a pedra *foi* removida. Os lençóis são tudo o que resta como troféus do vencedor. Anjos estão sentados no túmulo vazio para confirmar, com a sua alegre certeza, o que ele mesmo declarou em Betânia: “O Senhor ressuscitou.” “Ele é de fato a ressurreição e a vida; quem vive e crê nele nunca morrerá!”
+
+Sim! Por mais numerosos que sejam os pensamentos consoladores que se juntam em torno do túmulo de Lázaro, mais grandioso ainda é reunir-nos, como o próprio Jesus aqui nos convida a fazer, em torno do túmulo dele e contemplar a cena da sua própria ressurreição! Foi a manhã mais decisiva de todos os tempos. Ela será o ponto central da esperança e do triunfo da Igreja por toda a eternidade.
+
+“O Senhor ressuscitou!” Isso proclamava que a expiação estava completa, o pecado perdoado, a mediação aceita, a lei satisfeita, Deus glorificado! “O Senhor ressuscitou!” Isso proclamava ressurreição e vida para o seu povo: a vida (o *dom* da vida que tinha sido perdido) agora comprada de volta. Aquele poderoso vencedor não ressuscitou para si mesmo, mas como representante e penhor de multidões incontáveis, que exultam na morte dele como a vida delas, e na ressurreição dele como a promessa e a garantia da sua segurança eterna: “Eu sou o que vive”, e “porque eu vivo, vocês também viverão”.
+
+Antevendo a sua própria gloriosa ressurreição, ele bem podia dizer a Marta, que estava diante dele como representante da humanidade que chora, pecadora e gasta pela dor: “Quem vive e crê em mim nunca morrerá.” “*Em mim*, a morte já não é morte; é apenas um parêntese na vida, uma passagem para um estágio mais elevado de existência. *Em mim*, o túmulo é o vestíbulo do céu, o lugar onde se veste a imortalidade!”
+
+Leitor, esse mesmo forte consolo é seu. “Creia”, “Creia somente” nesse Senhor ressuscitado. Ele comprou tudo, pagou tudo, conquistou tudo! Olhe para dentro daquele túmulo vazio; veja o pecado cancelado, a culpa apagada, a lei engrandecida, a justiça honrada, o pecador salvo!
+
+Sim, e mais do que isso: quando você vê o vencedor moral saindo em marcha, revestido de vitória imortal, vê que ele não está sozinho! Ele vai à frente, anunciando uma multidão que ninguém pode contar. Sendo ele mesmo o precursor vitorioso, mostra a esses milhares exultantes “a *vereda* da vida”. Diz-lhes que não temam, nem por si mesmos nem por outros, aquele túmulo solitário. A maldição foi extraída dele; o ferrão envenenado foi arrancado. Ao passar pelos seus aposentos solitários, eles podem exultar ao pensar que alguém mais poderoso do que eles o santificou com a própria presença e transformou o que antes era um pórtico sombrio num arco de triunfo, com a inscrição: “Ó morte, eu serei as tuas pragas; ó sepultura, eu serei a tua destruição!”
+
+---
+
+J. R. Macduff · Memórias de Betânia · Capítulo 8 (1861)
+
+Tradução: A soma da Palavra (https://somadapalavra.com.br), licença CC BY 4.0. Original em domínio público.
+
+Leia no site, com referências cruzadas: https://somadapalavra.com.br/documentos/eu-sou-a-ressurreicao-e-a-vida-consolo-no-luto/
