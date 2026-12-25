@@ -15,6 +15,7 @@ Cada obra traz o texto original em inglês e as traduções, capítulo por capí
 | J. R. Macduff | [A Corça e as Águas](j-r-macduff/a-corca-e-as-aguas/) | 16 |
 | J. R. Macduff | [As Cidades de Refúgio](j-r-macduff/as-cidades-de-refugio/) | 10 |
 | A. W. Pink | [Os Atributos de Deus](a-w-pink/os-atributos-de-deus/) | 25 |
+| William G. T. Shedd | [Sermões ao Homem Natural](william-g-t-shedd/sermoes-ao-homem-natural/) | 21 |
 
 ## Comentários bíblicos (em tradução)
 
