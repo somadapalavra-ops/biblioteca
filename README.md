@@ -9,9 +9,11 @@ Cada obra traz o texto original em inglês e as traduções, capítulo por capí
 | Autor | Obra | Capítulos |
 |---|---|---|
 | William Arnot | [As Parábolas de Nosso Senhor](william-arnot/as-parabolas-de-nosso-senhor/) | 31 |
+| W. H. Griffith Thomas | [As Orações de Paulo](w-h-griffith-thomas/as-oracoes-de-paulo/) | 9 |
 | F. W. Krummacher | [O Salvador Sofredor](f-w-krummacher/o-salvador-sofredor/) | 54 |
 | J. R. Macduff | [Memórias de Betânia](j-r-macduff/memorias-de-betania/) | 23 |
 | J. R. Macduff | [A Corça e as Águas](j-r-macduff/a-corca-e-as-aguas/) | 16 |
+| J. R. Macduff | [As Cidades de Refúgio](j-r-macduff/as-cidades-de-refugio/) | 10 |
 | A. W. Pink | [Os Atributos de Deus](a-w-pink/os-atributos-de-deus/) | 25 |
 
 ## Comentários bíblicos (em tradução)
