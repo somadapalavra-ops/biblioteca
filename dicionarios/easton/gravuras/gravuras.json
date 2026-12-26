@@ -1,0 +1,1507 @@
+[
+ {
+  "arquivo": "abana-1.webp",
+  "verbete": "abana",
+  "legenda": "Rios de Damasco (mapa)",
+  "largura": 335,
+  "altura": 219
+ },
+ {
+  "arquivo": "abana-2.webp",
+  "verbete": "abana",
+  "legenda": "Rios de Damasco (mapa)",
+  "largura": 166,
+  "altura": 209
+ },
+ {
+  "arquivo": "absalom-1.webp",
+  "verbete": "absalom",
+  "legenda": "Túmulo de Absalão, Jerusalém",
+  "largura": 505,
+  "altura": 498
+ },
+ {
+  "arquivo": "acacia-1.webp",
+  "verbete": "acacia",
+  "legenda": "Acácia (Acacia seyal), a madeira de setim",
+  "largura": 439,
+  "altura": 545
+ },
+ {
+  "arquivo": "accad-1.webp",
+  "verbete": "accad",
+  "legenda": "Akker Kuf, ruínas ligadas a Acade",
+  "largura": 539,
+  "altura": 629
+ },
+ {
+  "arquivo": "aceldama-1.webp",
+  "verbete": "aceldama",
+  "legenda": "Aceldama",
+  "largura": 760,
+  "altura": 410
+ },
+ {
+  "arquivo": "adummim-1.webp",
+  "verbete": "adummim",
+  "legenda": "A estrada entre Jerusalém e Jericó",
+  "largura": 760,
+  "altura": 540
+ },
+ {
+  "arquivo": "agriculture-1.webp",
+  "verbete": "agriculture",
+  "legenda": "Lavoura antiga",
+  "largura": 760,
+  "altura": 342
+ },
+ {
+  "arquivo": "alexandria-1.webp",
+  "verbete": "alexandria",
+  "legenda": "Alexandria antiga",
+  "largura": 572,
+  "altura": 479
+ },
+ {
+  "arquivo": "almond-1.webp",
+  "verbete": "almond",
+  "legenda": "Ramo de amendoeira",
+  "largura": 334,
+  "altura": 516
+ },
+ {
+  "arquivo": "altar-1.webp",
+  "verbete": "altar",
+  "legenda": "Altar de bronze e altar de ouro",
+  "largura": 464,
+  "altura": 462
+ },
+ {
+  "arquivo": "anise-1.webp",
+  "verbete": "anise",
+  "legenda": "Endro (Peucedanum graveolens)",
+  "largura": 505,
+  "altura": 538
+ },
+ {
+  "arquivo": "antioch-1.webp",
+  "verbete": "antioch",
+  "legenda": "Mapa da posição de Antioquia da Síria",
+  "largura": 475,
+  "altura": 562
+ },
+ {
+  "arquivo": "antiochus-1.webp",
+  "verbete": "antiochus",
+  "legenda": "Antíoco Epifânio",
+  "largura": 359,
+  "altura": 385
+ },
+ {
+  "arquivo": "antiochus-2.webp",
+  "verbete": "antiochus",
+  "legenda": "Antíoco, o Grande",
+  "largura": 275,
+  "altura": 292
+ },
+ {
+  "arquivo": "antonia-1.webp",
+  "verbete": "antonia",
+  "legenda": "Planta mostrando a posição da Torre Antônia",
+  "largura": 464,
+  "altura": 670
+ },
+ {
+  "arquivo": "arabia-1.webp",
+  "verbete": "arabia",
+  "legenda": "Mapa da Arábia",
+  "largura": 760,
+  "altura": 699
+ },
+ {
+  "arquivo": "arch-1.webp",
+  "verbete": "arch",
+  "legenda": "Restos de arco no muro do Templo, Jerusalém",
+  "largura": 468,
+  "altura": 548
+ },
+ {
+  "arquivo": "archer-1.webp",
+  "verbete": "archer",
+  "legenda": "Arqueiro (escultura assíria)",
+  "largura": 665,
+  "altura": 485
+ },
+ {
+  "arquivo": "areopagus-1.webp",
+  "verbete": "areopagus",
+  "legenda": "Areópago",
+  "largura": 760,
+  "altura": 553
+ },
+ {
+  "arquivo": "ark-1.webp",
+  "verbete": "ark",
+  "legenda": "Arca da aliança",
+  "largura": 618,
+  "altura": 502
+ },
+ {
+  "arquivo": "ashkelon-1.webp",
+  "verbete": "ashkelon",
+  "legenda": "Ruínas de Ascalom",
+  "largura": 760,
+  "altura": 439
+ },
+ {
+  "arquivo": "ashtoreth-1.webp",
+  "verbete": "ashtoreth",
+  "legenda": "Astarote",
+  "largura": 312,
+  "altura": 309
+ },
+ {
+  "arquivo": "asia-1.webp",
+  "verbete": "asia",
+  "legenda": "A Ásia proconsular e as sete igrejas",
+  "largura": 608,
+  "altura": 520
+ },
+ {
+  "arquivo": "asp-1.webp",
+  "verbete": "asp",
+  "legenda": "Naja egípcia",
+  "largura": 475,
+  "altura": 442
+ },
+ {
+  "arquivo": "assyria-1.webp",
+  "verbete": "assyria",
+  "legenda": "Mapa da Assíria",
+  "largura": 760,
+  "altura": 572
+ },
+ {
+  "arquivo": "athens-1.webp",
+  "verbete": "athens",
+  "legenda": "A Acrópole, Atenas",
+  "largura": 562,
+  "altura": 578
+ },
+ {
+  "arquivo": "augustus-1.webp",
+  "verbete": "augustus",
+  "legenda": "Moeda de Augusto",
+  "largura": 321,
+  "altura": 312
+ },
+ {
+  "arquivo": "baalbec-1.webp",
+  "verbete": "baalbec",
+  "legenda": "Ruínas de Baalbek",
+  "largura": 760,
+  "altura": 407
+ },
+ {
+  "arquivo": "babel-tower-of-1.webp",
+  "verbete": "babel-tower-of",
+  "legenda": "Birs Nimrud",
+  "largura": 551,
+  "altura": 732
+ },
+ {
+  "arquivo": "babylon-1.webp",
+  "verbete": "babylon",
+  "legenda": "Escrita cuneiforme",
+  "largura": 489,
+  "altura": 216
+ },
+ {
+  "arquivo": "balance-1.webp",
+  "verbete": "balance",
+  "legenda": "Balança",
+  "largura": 505,
+  "altura": 405
+ },
+ {
+  "arquivo": "balm-1.webp",
+  "verbete": "balm",
+  "legenda": "Bálsamo de Gileade",
+  "largura": 339,
+  "altura": 489
+ },
+ {
+  "arquivo": "banquet-1.webp",
+  "verbete": "banquet",
+  "legenda": "Orientais sentados à mesa",
+  "largura": 760,
+  "altura": 492
+ },
+ {
+  "arquivo": "battlement-1.webp",
+  "verbete": "battlement",
+  "legenda": "Parapeito no terraço da casa",
+  "largura": 618,
+  "altura": 635
+ },
+ {
+  "arquivo": "beard-1.webp",
+  "verbete": "beard",
+  "legenda": "Modos egípcios de usar a barba",
+  "largura": 538,
+  "altura": 239
+ },
+ {
+  "arquivo": "beard-2.webp",
+  "verbete": "beard",
+  "legenda": "Modos assírios de usar a barba",
+  "largura": 535,
+  "altura": 253
+ },
+ {
+  "arquivo": "bed-1.webp",
+  "verbete": "bed",
+  "legenda": "Camas orientais",
+  "largura": 492,
+  "altura": 698
+ },
+ {
+  "arquivo": "beersheba-1.webp",
+  "verbete": "beersheba",
+  "legenda": "Um dos poços de Berseba",
+  "largura": 592,
+  "altura": 496
+ },
+ {
+  "arquivo": "bethany-1.webp",
+  "verbete": "bethany",
+  "legenda": "Betânia",
+  "largura": 760,
+  "altura": 499
+ },
+ {
+  "arquivo": "bethesda-1.webp",
+  "verbete": "bethesda",
+  "legenda": "Betesda",
+  "largura": 760,
+  "altura": 478
+ },
+ {
+  "arquivo": "bethlehem-1.webp",
+  "verbete": "bethlehem",
+  "legenda": "Belém",
+  "largura": 760,
+  "altura": 561
+ },
+ {
+  "arquivo": "bittern-1.webp",
+  "verbete": "bittern",
+  "legenda": "Abetouro",
+  "largura": 451,
+  "altura": 479
+ },
+ {
+  "arquivo": "book-1.webp",
+  "verbete": "book",
+  "legenda": "Livros antigos",
+  "largura": 738,
+  "altura": 468
+ },
+ {
+  "arquivo": "bottle-1.webp",
+  "verbete": "bottle",
+  "legenda": "Odres",
+  "largura": 555,
+  "altura": 685
+ },
+ {
+  "arquivo": "box-tree-1.webp",
+  "verbete": "box-tree",
+  "legenda": "Ramo de buxo",
+  "largura": 505,
+  "altura": 732
+ },
+ {
+  "arquivo": "bricks-1.webp",
+  "verbete": "bricks",
+  "legenda": "Fabricação de tijolos no Egito",
+  "largura": 568,
+  "altura": 435
+ },
+ {
+  "arquivo": "bulrush-1.webp",
+  "verbete": "bulrush",
+  "legenda": "Papiro",
+  "largura": 272,
+  "altura": 495
+ },
+ {
+  "arquivo": "caesarea-1.webp",
+  "verbete": "caesarea",
+  "legenda": "Molhe e porto de Cesareia",
+  "largura": 760,
+  "altura": 606
+ },
+ {
+  "arquivo": "camel-1.webp",
+  "verbete": "camel",
+  "legenda": "Camelo bactriano",
+  "largura": 488,
+  "altura": 396
+ },
+ {
+  "arquivo": "camel-2.webp",
+  "verbete": "camel",
+  "legenda": "Camelo árabe",
+  "largura": 525,
+  "altura": 452
+ },
+ {
+  "arquivo": "camphire-1.webp",
+  "verbete": "camphire",
+  "legenda": "Hena",
+  "largura": 342,
+  "altura": 432
+ },
+ {
+  "arquivo": "canaan-1.webp",
+  "verbete": "canaan",
+  "legenda": "Canaã no tempo dos patriarcas",
+  "largura": 760,
+  "altura": 1303
+ },
+ {
+  "arquivo": "canaan-2.webp",
+  "verbete": "canaan",
+  "legenda": "Canaã dividida entre as tribos",
+  "largura": 760,
+  "altura": 1273
+ },
+ {
+  "arquivo": "candlestick-1.webp",
+  "verbete": "candlestick",
+  "legenda": "O candelabro de ouro",
+  "largura": 760,
+  "altura": 643
+ },
+ {
+  "arquivo": "capernaum-1.webp",
+  "verbete": "capernaum",
+  "legenda": "Tell Hum (Cafarnaum)",
+  "largura": 760,
+  "altura": 530
+ },
+ {
+  "arquivo": "carmel-1.webp",
+  "verbete": "carmel",
+  "legenda": "O Carmelo visto de Haifa",
+  "largura": 760,
+  "altura": 538
+ },
+ {
+  "arquivo": "carmel-2.webp",
+  "verbete": "carmel",
+  "legenda": "O lugar do sacrifício de Elias, Carmelo",
+  "largura": 760,
+  "altura": 752
+ },
+ {
+  "arquivo": "cart-1.webp",
+  "verbete": "cart",
+  "legenda": "Carro de bois oriental",
+  "largura": 641,
+  "altura": 415
+ },
+ {
+  "arquivo": "cedar-1.webp",
+  "verbete": "cedar",
+  "legenda": "Cedros do Líbano",
+  "largura": 760,
+  "altura": 558
+ },
+ {
+  "arquivo": "chaldea-1.webp",
+  "verbete": "chaldea",
+  "legenda": "Relato caldeu de Babel",
+  "largura": 760,
+  "altura": 510
+ },
+ {
+  "arquivo": "chameleon-1.webp",
+  "verbete": "chameleon",
+  "legenda": "Camaleão",
+  "largura": 525,
+  "altura": 435
+ },
+ {
+  "arquivo": "chariot-1.webp",
+  "verbete": "chariot",
+  "legenda": "Carros de guerra",
+  "largura": 760,
+  "altura": 451
+ },
+ {
+  "arquivo": "chestnut-tree-1.webp",
+  "verbete": "chestnut-tree",
+  "legenda": "Ramo de plátano oriental",
+  "largura": 528,
+  "altura": 615
+ },
+ {
+  "arquivo": "cinnamon-1.webp",
+  "verbete": "cinnamon",
+  "legenda": "Canela",
+  "largura": 342,
+  "altura": 455
+ },
+ {
+  "arquivo": "colour-1.webp",
+  "verbete": "colour",
+  "legenda": "Múrex (molusco da púrpura)",
+  "largura": 342,
+  "altura": 488
+ },
+ {
+  "arquivo": "coney-1.webp",
+  "verbete": "coney",
+  "legenda": "Coelho-da-rocha",
+  "largura": 527,
+  "altura": 358
+ },
+ {
+  "arquivo": "coriander-1.webp",
+  "verbete": "coriander",
+  "legenda": "Coentro",
+  "largura": 422,
+  "altura": 489
+ },
+ {
+  "arquivo": "cormorant-1.webp",
+  "verbete": "cormorant",
+  "legenda": "Corvo-marinho",
+  "largura": 522,
+  "altura": 418
+ },
+ {
+  "arquivo": "cross-1.webp",
+  "verbete": "cross",
+  "legenda": "Lábaro",
+  "largura": 185,
+  "altura": 452
+ },
+ {
+  "arquivo": "crown-1.webp",
+  "verbete": "crown",
+  "legenda": "Coroas asiáticas modernas",
+  "largura": 525,
+  "altura": 322
+ },
+ {
+  "arquivo": "cummin-1.webp",
+  "verbete": "cummin",
+  "legenda": "Cominho",
+  "largura": 485,
+  "altura": 452
+ },
+ {
+  "arquivo": "cypress-1.webp",
+  "verbete": "cypress",
+  "legenda": "Ramo de cipreste",
+  "largura": 379,
+  "altura": 482
+ },
+ {
+  "arquivo": "cyrus-1.webp",
+  "verbete": "cyrus",
+  "legenda": "Túmulo de Ciro em Murghab",
+  "largura": 585,
+  "altura": 508
+ },
+ {
+  "arquivo": "cyrus-2.webp",
+  "verbete": "cyrus",
+  "legenda": "Estátua de Ciro",
+  "largura": 625,
+  "altura": 1151
+ },
+ {
+  "arquivo": "damascus-1.webp",
+  "verbete": "damascus",
+  "legenda": "Damasco",
+  "largura": 760,
+  "altura": 560
+ },
+ {
+  "arquivo": "dan-1.webp",
+  "verbete": "dan",
+  "legenda": "Mapa do território de Dã",
+  "largura": 479,
+  "altura": 549
+ },
+ {
+  "arquivo": "daric-1.webp",
+  "verbete": "daric",
+  "legenda": "Dárico",
+  "largura": 528,
+  "altura": 312
+ },
+ {
+  "arquivo": "david-1.webp",
+  "verbete": "david",
+  "legenda": "Suposto túmulo de Davi, monte Sião",
+  "largura": 760,
+  "altura": 350
+ },
+ {
+  "arquivo": "dead-sea-1.webp",
+  "verbete": "dead-sea",
+  "legenda": "Extremo norte do mar Morto",
+  "largura": 760,
+  "altura": 459
+ },
+ {
+  "arquivo": "decapolis-1.webp",
+  "verbete": "decapolis",
+  "legenda": "Mapa da região de Decápolis",
+  "largura": 547,
+  "altura": 562
+ },
+ {
+  "arquivo": "diana-1.webp",
+  "verbete": "diana",
+  "legenda": "Diana (Ártemis)",
+  "largura": 299,
+  "altura": 792
+ },
+ {
+  "arquivo": "doves-dung-1.webp",
+  "verbete": "doves-dung",
+  "legenda": "Estrela-de-belém",
+  "largura": 442,
+  "altura": 346
+ },
+ {
+  "arquivo": "eagle-1.webp",
+  "verbete": "eagle",
+  "legenda": "Abutre",
+  "largura": 475,
+  "altura": 575
+ },
+ {
+  "arquivo": "egypt-1.webp",
+  "verbete": "egypt",
+  "legenda": "O vale do Nilo",
+  "largura": 565,
+  "altura": 1222
+ },
+ {
+  "arquivo": "egypt-2.webp",
+  "verbete": "egypt",
+  "legenda": "Esfinge e pirâmides",
+  "largura": 760,
+  "altura": 517
+ },
+ {
+  "arquivo": "egypt-3.webp",
+  "verbete": "egypt",
+  "legenda": "Pedra com hieróglifos",
+  "largura": 318,
+  "altura": 545
+ },
+ {
+  "arquivo": "elah-1.webp",
+  "verbete": "elah",
+  "legenda": "Vale de Elá",
+  "largura": 760,
+  "altura": 383
+ },
+ {
+  "arquivo": "embalming-1.webp",
+  "verbete": "embalming",
+  "legenda": "Sarcófago da rainha Nefertari",
+  "largura": 212,
+  "altura": 865
+ },
+ {
+  "arquivo": "en-rogel-1.webp",
+  "verbete": "en-rogel",
+  "legenda": "Bir Eyub (En-Rogel)",
+  "largura": 760,
+  "altura": 363
+ },
+ {
+  "arquivo": "ensign-1.webp",
+  "verbete": "ensign",
+  "legenda": "Estandartes romanos",
+  "largura": 479,
+  "altura": 566
+ },
+ {
+  "arquivo": "ephesus-1.webp",
+  "verbete": "ephesus",
+  "legenda": "Ruínas do teatro de Éfeso",
+  "largura": 760,
+  "altura": 388
+ },
+ {
+  "arquivo": "esarhaddon-1.webp",
+  "verbete": "esarhaddon",
+  "legenda": "Esar-Hadom",
+  "largura": 625,
+  "altura": 622
+ },
+ {
+  "arquivo": "esdraelon-1.webp",
+  "verbete": "esdraelon",
+  "legenda": "Planície de Esdrelom",
+  "largura": 691,
+  "altura": 502
+ },
+ {
+  "arquivo": "fallow-deer-1.webp",
+  "verbete": "fallow-deer",
+  "legenda": "Gamo",
+  "largura": 535,
+  "altura": 455
+ },
+ {
+  "arquivo": "fan-1.webp",
+  "verbete": "fan",
+  "legenda": "Joeirando o grão",
+  "largura": 355,
+  "altura": 282
+ },
+ {
+  "arquivo": "farthing-1.webp",
+  "verbete": "farthing",
+  "legenda": "Asse",
+  "largura": 475,
+  "altura": 239
+ },
+ {
+  "arquivo": "farthing-2.webp",
+  "verbete": "farthing",
+  "legenda": "Quadrante",
+  "largura": 425,
+  "altura": 186
+ },
+ {
+  "arquivo": "ferret-1.webp",
+  "verbete": "ferret",
+  "legenda": "Lagartixa",
+  "largura": 760,
+  "altura": 210
+ },
+ {
+  "arquivo": "fig-1.webp",
+  "verbete": "fig",
+  "legenda": "Ramo de figueira",
+  "largura": 628,
+  "altura": 745
+ },
+ {
+  "arquivo": "firkin-1.webp",
+  "verbete": "firkin",
+  "legenda": "Ânfora",
+  "largura": 485,
+  "altura": 342
+ },
+ {
+  "arquivo": "fitches-1.webp",
+  "verbete": "fitches",
+  "legenda": "Endro (Nigella sativa)",
+  "largura": 408,
+  "altura": 589
+ },
+ {
+  "arquivo": "flax-1.webp",
+  "verbete": "flax",
+  "legenda": "Linho",
+  "largura": 315,
+  "altura": 518
+ },
+ {
+  "arquivo": "flesh-hook-1.webp",
+  "verbete": "flesh-hook",
+  "legenda": "Garfos do altar",
+  "largura": 528,
+  "altura": 352
+ },
+ {
+  "arquivo": "fold-1.webp",
+  "verbete": "fold",
+  "legenda": "Aprisco",
+  "largura": 760,
+  "altura": 596
+ },
+ {
+  "arquivo": "fountain-of-the-virgin-1.webp",
+  "verbete": "fountain-of-the-virgin",
+  "legenda": "Fonte da Virgem",
+  "largura": 760,
+  "altura": 739
+ },
+ {
+  "arquivo": "fox-1.webp",
+  "verbete": "fox",
+  "legenda": "Raposa da Síria",
+  "largura": 451,
+  "altura": 402
+ },
+ {
+  "arquivo": "frontlets-1.webp",
+  "verbete": "frontlets",
+  "legenda": "Tefilin (filactério)",
+  "largura": 299,
+  "altura": 349
+ },
+ {
+  "arquivo": "gadara-1.webp",
+  "verbete": "gadara",
+  "legenda": "Ruínas de Um-Keis (Gadara)",
+  "largura": 760,
+  "altura": 301
+ },
+ {
+  "arquivo": "galilee-sea-of-1.webp",
+  "verbete": "galilee-sea-of",
+  "legenda": "Mapa do mar da Galileia",
+  "largura": 760,
+  "altura": 966
+ },
+ {
+  "arquivo": "gethsemane-1.webp",
+  "verbete": "gethsemane",
+  "legenda": "Getsêmani nos dias atuais",
+  "largura": 760,
+  "altura": 547
+ },
+ {
+  "arquivo": "gihon-1.webp",
+  "verbete": "gihon",
+  "legenda": "Birket el-Mamilla",
+  "largura": 760,
+  "altura": 416
+ },
+ {
+  "arquivo": "goat-1.webp",
+  "verbete": "goat",
+  "legenda": "Cabra-montesa",
+  "largura": 760,
+  "altura": 760
+ },
+ {
+  "arquivo": "hawk-1.webp",
+  "verbete": "hawk",
+  "legenda": "Gavião",
+  "largura": 525,
+  "altura": 488
+ },
+ {
+  "arquivo": "head-dress-1.webp",
+  "verbete": "head-dress",
+  "legenda": "Toucado com chifre das mulheres drusas",
+  "largura": 760,
+  "altura": 722
+ },
+ {
+  "arquivo": "heath-1.webp",
+  "verbete": "heath",
+  "legenda": "Zimbro-sabina",
+  "largura": 528,
+  "altura": 735
+ },
+ {
+  "arquivo": "heron-1.webp",
+  "verbete": "heron",
+  "legenda": "Garça",
+  "largura": 521,
+  "altura": 649
+ },
+ {
+  "arquivo": "hor-1.webp",
+  "verbete": "hor",
+  "legenda": "Monte Hor",
+  "largura": 760,
+  "altura": 328
+ },
+ {
+  "arquivo": "husk-1.webp",
+  "verbete": "husk",
+  "legenda": "Vagem, folhas e flor da alfarrobeira",
+  "largura": 416,
+  "altura": 459
+ },
+ {
+  "arquivo": "inkhorn-1.webp",
+  "verbete": "inkhorn",
+  "legenda": "Tinteiro e cálamo",
+  "largura": 585,
+  "altura": 385
+ },
+ {
+  "arquivo": "israel-1.webp",
+  "verbete": "israel",
+  "legenda": "Os reinos de Judá e Israel",
+  "largura": 760,
+  "altura": 1146
+ },
+ {
+  "arquivo": "jacobs-well-1.webp",
+  "verbete": "jacobs-well",
+  "legenda": "Poço de Jacó",
+  "largura": 760,
+  "altura": 1266
+ },
+ {
+  "arquivo": "jericho-1.webp",
+  "verbete": "jericho",
+  "legenda": "Jericó",
+  "largura": 760,
+  "altura": 545
+ },
+ {
+  "arquivo": "jerusalem-1.webp",
+  "verbete": "jerusalem",
+  "legenda": "Planta da Jerusalém antiga",
+  "largura": 719,
+  "altura": 705
+ },
+ {
+  "arquivo": "jerusalem-2.webp",
+  "verbete": "jerusalem",
+  "legenda": "Planta da Jerusalém moderna",
+  "largura": 760,
+  "altura": 639
+ },
+ {
+  "arquivo": "joppa-1.webp",
+  "verbete": "joppa",
+  "legenda": "Mapa de Jope e do caminho até Jerusalém",
+  "largura": 760,
+  "altura": 668
+ },
+ {
+  "arquivo": "jordan-1.webp",
+  "verbete": "jordan",
+  "legenda": "Nascente do Jordão perto de Banias",
+  "largura": 760,
+  "altura": 544
+ },
+ {
+  "arquivo": "juniper-1.webp",
+  "verbete": "juniper",
+  "legenda": "Zimbro",
+  "largura": 355,
+  "altura": 428
+ },
+ {
+  "arquivo": "kidron-1.webp",
+  "verbete": "kidron",
+  "legenda": "Túmulos no vale do Cedrom",
+  "largura": 760,
+  "altura": 707
+ },
+ {
+  "arquivo": "laver-1.webp",
+  "verbete": "laver",
+  "legenda": "Pia de bronze",
+  "largura": 372,
+  "altura": 429
+ },
+ {
+  "arquivo": "lentiles-1.webp",
+  "verbete": "lentiles",
+  "legenda": "Lentilha",
+  "largura": 422,
+  "altura": 532
+ },
+ {
+  "arquivo": "lily-1.webp",
+  "verbete": "lily",
+  "legenda": "Lírio (Lilium chalcedonicum)",
+  "largura": 449,
+  "altura": 532
+ },
+ {
+  "arquivo": "lily-2.webp",
+  "verbete": "lily",
+  "legenda": "Anêmona (Anemone coronaria)",
+  "largura": 398,
+  "altura": 475
+ },
+ {
+  "arquivo": "locust-1.webp",
+  "verbete": "locust",
+  "legenda": "Gafanhoto",
+  "largura": 532,
+  "altura": 252
+ },
+ {
+  "arquivo": "lodge-1.webp",
+  "verbete": "lodge",
+  "legenda": "Choça no jardim",
+  "largura": 518,
+  "altura": 358
+ },
+ {
+  "arquivo": "magdala-1.webp",
+  "verbete": "magdala",
+  "legenda": "Magdala",
+  "largura": 760,
+  "altura": 1382
+ },
+ {
+  "arquivo": "mandrakes-1.webp",
+  "verbete": "mandrakes",
+  "legenda": "Mandrágora",
+  "largura": 415,
+  "altura": 509
+ },
+ {
+  "arquivo": "manna-1.webp",
+  "verbete": "manna",
+  "legenda": "Flor do freixo-do-maná",
+  "largura": 531,
+  "altura": 609
+ },
+ {
+  "arquivo": "manna-2.webp",
+  "verbete": "manna",
+  "legenda": "Tamargueira do maná",
+  "largura": 475,
+  "altura": 722
+ },
+ {
+  "arquivo": "melita-1.webp",
+  "verbete": "melita",
+  "legenda": "Mapa de Malta",
+  "largura": 628,
+  "altura": 426
+ },
+ {
+  "arquivo": "memphis-1.webp",
+  "verbete": "memphis",
+  "legenda": "Estátua tombada de Ramsés, o Grande, em Mênfis",
+  "largura": 760,
+  "altura": 500
+ },
+ {
+  "arquivo": "mill-1.webp",
+  "verbete": "mill",
+  "legenda": "Mulheres moendo no moinho",
+  "largura": 760,
+  "altura": 652
+ },
+ {
+  "arquivo": "millet-1.webp",
+  "verbete": "millet",
+  "legenda": "Milho-miúdo",
+  "largura": 518,
+  "altura": 708
+ },
+ {
+  "arquivo": "mint-1.webp",
+  "verbete": "mint",
+  "legenda": "Hortelã",
+  "largura": 415,
+  "altura": 681
+ },
+ {
+  "arquivo": "mizpah-1.webp",
+  "verbete": "mizpah",
+  "legenda": "Nebi Samwil (Mispá)",
+  "largura": 760,
+  "altura": 491
+ },
+ {
+  "arquivo": "moabite-stone-1.webp",
+  "verbete": "moabite-stone",
+  "legenda": "A pedra moabita",
+  "largura": 438,
+  "altura": 778
+ },
+ {
+  "arquivo": "money-1.webp",
+  "verbete": "money",
+  "legenda": "Tetradracma ateniense",
+  "largura": 668,
+  "altura": 352
+ },
+ {
+  "arquivo": "mulberry-1.webp",
+  "verbete": "mulberry",
+  "legenda": "Choupo-tremedor",
+  "largura": 538,
+  "altura": 699
+ },
+ {
+  "arquivo": "music-1.webp",
+  "verbete": "music",
+  "legenda": "Instrumentos musicais",
+  "largura": 688,
+  "altura": 419
+ },
+ {
+  "arquivo": "myrrh-1.webp",
+  "verbete": "myrrh",
+  "legenda": "Árvore da mirra (Balsamodendron myrrha)",
+  "largura": 419,
+  "altura": 579
+ },
+ {
+  "arquivo": "myrrh-2.webp",
+  "verbete": "myrrh",
+  "legenda": "Láudano",
+  "largura": 497,
+  "altura": 568
+ },
+ {
+  "arquivo": "myrtle-1.webp",
+  "verbete": "myrtle",
+  "legenda": "Murta",
+  "largura": 398,
+  "altura": 522
+ },
+ {
+  "arquivo": "nain-1.webp",
+  "verbete": "nain",
+  "legenda": "Naim",
+  "largura": 760,
+  "altura": 566
+ },
+ {
+  "arquivo": "nazareth-1.webp",
+  "verbete": "nazareth",
+  "legenda": "Nazaré",
+  "largura": 760,
+  "altura": 1347
+ },
+ {
+  "arquivo": "nebo-1.webp",
+  "verbete": "nebo",
+  "legenda": "Nebo",
+  "largura": 392,
+  "altura": 958
+ },
+ {
+  "arquivo": "nebuchadnezzar-1.webp",
+  "verbete": "nebuchadnezzar",
+  "legenda": "Camafeu de Nabucodonosor",
+  "largura": 352,
+  "altura": 358
+ },
+ {
+  "arquivo": "nineveh-1.webp",
+  "verbete": "nineveh",
+  "legenda": "Laje esculpida de Nínive",
+  "largura": 760,
+  "altura": 496
+ },
+ {
+  "arquivo": "nineveh-2.webp",
+  "verbete": "nineveh",
+  "legenda": "Templo assírio restaurado",
+  "largura": 760,
+  "altura": 980
+ },
+ {
+  "arquivo": "nisroch-1.webp",
+  "verbete": "nisroch",
+  "legenda": "Nisroque",
+  "largura": 365,
+  "altura": 869
+ },
+ {
+  "arquivo": "olive-tree-1.webp",
+  "verbete": "olive-tree",
+  "legenda": "Oliveira",
+  "largura": 760,
+  "altura": 655
+ },
+ {
+  "arquivo": "oven-1.webp",
+  "verbete": "oven",
+  "legenda": "Forno de assar pão",
+  "largura": 448,
+  "altura": 444
+ },
+ {
+  "arquivo": "owl-1.webp",
+  "verbete": "owl",
+  "legenda": "Bufo-real",
+  "largura": 512,
+  "altura": 712
+ },
+ {
+  "arquivo": "palestine-1.webp",
+  "verbete": "palestine",
+  "legenda": "Mapa físico da Palestina",
+  "largura": 760,
+  "altura": 1245
+ },
+ {
+  "arquivo": "palestine-2.webp",
+  "verbete": "palestine",
+  "legenda": "A Palestina sob Herodes",
+  "largura": 760,
+  "altura": 1155
+ },
+ {
+  "arquivo": "palm-tree-1.webp",
+  "verbete": "palm-tree",
+  "legenda": "Tamareira",
+  "largura": 522,
+  "altura": 762
+ },
+ {
+  "arquivo": "partridge-1.webp",
+  "verbete": "partridge",
+  "legenda": "Perdiz-do-deserto",
+  "largura": 463,
+  "altura": 638
+ },
+ {
+  "arquivo": "paul-1.webp",
+  "verbete": "paul",
+  "legenda": "Primeira viagem missionária de Paulo",
+  "largura": 760,
+  "altura": 544
+ },
+ {
+  "arquivo": "paul-2.webp",
+  "verbete": "paul",
+  "legenda": "Segunda viagem missionária de Paulo",
+  "largura": 760,
+  "altura": 608
+ },
+ {
+  "arquivo": "paul-3.webp",
+  "verbete": "paul",
+  "legenda": "Terceira viagem missionária de Paulo",
+  "largura": 399,
+  "altura": 522
+ },
+ {
+  "arquivo": "paul-4.webp",
+  "verbete": "paul",
+  "legenda": "A viagem de Paulo a Roma",
+  "largura": 760,
+  "altura": 548
+ },
+ {
+  "arquivo": "pelicans-1.webp",
+  "verbete": "pelicans",
+  "legenda": "Pelicano",
+  "largura": 601,
+  "altura": 682
+ },
+ {
+  "arquivo": "penny-1.webp",
+  "verbete": "penny",
+  "legenda": "Denário",
+  "largura": 515,
+  "altura": 266
+ },
+ {
+  "arquivo": "persia-1.webp",
+  "verbete": "persia",
+  "legenda": "Antigos reis persas, Persépolis",
+  "largura": 760,
+  "altura": 263
+ },
+ {
+  "arquivo": "pharaoh-1.webp",
+  "verbete": "pharaoh",
+  "legenda": "Tutmés III",
+  "largura": 392,
+  "altura": 832
+ },
+ {
+  "arquivo": "pharaoh-2.webp",
+  "verbete": "pharaoh",
+  "legenda": "Cabeça da múmia de Seti I",
+  "largura": 332,
+  "altura": 435
+ },
+ {
+  "arquivo": "pharaoh-3.webp",
+  "verbete": "pharaoh",
+  "legenda": "Estátua de Ramsés II, o faraó da opressão",
+  "largura": 760,
+  "altura": 1102
+ },
+ {
+  "arquivo": "pharaoh-4.webp",
+  "verbete": "pharaoh",
+  "legenda": "Cabeça da múmia de Ramsés II",
+  "largura": 468,
+  "altura": 536
+ },
+ {
+  "arquivo": "philadelphia-1.webp",
+  "verbete": "philadelphia",
+  "legenda": "Filadélfia",
+  "largura": 760,
+  "altura": 518
+ },
+ {
+  "arquivo": "phylacteries-1.webp",
+  "verbete": "phylacteries",
+  "legenda": "Tefilin no braço",
+  "largura": 318,
+  "altura": 419
+ },
+ {
+  "arquivo": "pomegranate-1.webp",
+  "verbete": "pomegranate",
+  "legenda": "Ramo e fruto da romãzeira",
+  "largura": 601,
+  "altura": 809
+ },
+ {
+  "arquivo": "pools-of-solomon-1.webp",
+  "verbete": "pools-of-solomon",
+  "legenda": "Tanques de Salomão",
+  "largura": 760,
+  "altura": 485
+ },
+ {
+  "arquivo": "priest-1.webp",
+  "verbete": "priest",
+  "legenda": "Sumo sacerdote",
+  "largura": 760,
+  "altura": 872
+ },
+ {
+  "arquivo": "puteoli-1.webp",
+  "verbete": "puteoli",
+  "legenda": "O cais de Putéoli",
+  "largura": 760,
+  "altura": 551
+ },
+ {
+  "arquivo": "quails-1.webp",
+  "verbete": "quails",
+  "legenda": "Codorniz",
+  "largura": 559,
+  "altura": 628
+ },
+ {
+  "arquivo": "rameses-1.webp",
+  "verbete": "rameses",
+  "legenda": "Tijolo de palha seco ao sol com o cartucho de Ramsés II",
+  "largura": 312,
+  "altura": 605
+ },
+ {
+  "arquivo": "roe-1.webp",
+  "verbete": "roe",
+  "legenda": "Gazelas",
+  "largura": 760,
+  "altura": 581
+ },
+ {
+  "arquivo": "rome-1.webp",
+  "verbete": "rome",
+  "legenda": "O Império Romano sob Augusto",
+  "largura": 760,
+  "altura": 604
+ },
+ {
+  "arquivo": "rose-1.webp",
+  "verbete": "rose",
+  "legenda": "Espirradeira (loendro)",
+  "largura": 395,
+  "altura": 528
+ },
+ {
+  "arquivo": "saffron-1.webp",
+  "verbete": "saffron",
+  "legenda": "Açafrão",
+  "largura": 415,
+  "altura": 852
+ },
+ {
+  "arquivo": "samaritans-1.webp",
+  "verbete": "samaritans",
+  "legenda": "Sacerdote samaritano e o Pentateuco",
+  "largura": 760,
+  "altura": 1046
+ },
+ {
+  "arquivo": "sandals-1.webp",
+  "verbete": "sandals",
+  "legenda": "Sandálias",
+  "largura": 611,
+  "altura": 258
+ },
+ {
+  "arquivo": "sandals-2.webp",
+  "verbete": "sandals",
+  "legenda": "Sandálias",
+  "largura": 395,
+  "altura": 422
+ },
+ {
+  "arquivo": "sargon-1.webp",
+  "verbete": "sargon",
+  "legenda": "Cilindro que registra a conquista de Samaria por Sargão",
+  "largura": 415,
+  "altura": 495
+ },
+ {
+  "arquivo": "scorpions-1.webp",
+  "verbete": "scorpions",
+  "legenda": "Escorpião",
+  "largura": 381,
+  "altura": 521
+ },
+ {
+  "arquivo": "sea-the-1.webp",
+  "verbete": "sea-the",
+  "legenda": "Forma provável do mar de fundição",
+  "largura": 457,
+  "altura": 463
+ },
+ {
+  "arquivo": "seal-1.webp",
+  "verbete": "seal",
+  "legenda": "Selos judaicos",
+  "largura": 272,
+  "altura": 265
+ },
+ {
+  "arquivo": "seal-2.webp",
+  "verbete": "seal",
+  "legenda": "Anéis de selar egípcios",
+  "largura": 395,
+  "altura": 472
+ },
+ {
+  "arquivo": "sela-1.webp",
+  "verbete": "sela",
+  "legenda": "A rocha de Petra",
+  "largura": 760,
+  "altura": 637
+ },
+ {
+  "arquivo": "sennacherib-1.webp",
+  "verbete": "sennacherib",
+  "legenda": "Senaqueribe no carro",
+  "largura": 735,
+  "altura": 702
+ },
+ {
+  "arquivo": "sheep-1.webp",
+  "verbete": "sheep",
+  "legenda": "Ovelhas e pastor do Oriente",
+  "largura": 760,
+  "altura": 799
+ },
+ {
+  "arquivo": "shekel-1.webp",
+  "verbete": "shekel",
+  "legenda": "Meio siclo",
+  "largura": 495,
+  "altura": 266
+ },
+ {
+  "arquivo": "shekel-2.webp",
+  "verbete": "shekel",
+  "legenda": "Zuza, ou quarto de siclo",
+  "largura": 432,
+  "altura": 239
+ },
+ {
+  "arquivo": "shewbread-1.webp",
+  "verbete": "shewbread",
+  "legenda": "Mesa dos pães da proposição",
+  "largura": 645,
+  "altura": 529
+ },
+ {
+  "arquivo": "signet-1.webp",
+  "verbete": "signet",
+  "legenda": "Selo de Ageu",
+  "largura": 248,
+  "altura": 238
+ },
+ {
+  "arquivo": "siloam-pool-of-1.webp",
+  "verbete": "siloam-pool-of",
+  "legenda": "A inscrição de Siloé",
+  "largura": 760,
+  "altura": 299
+ },
+ {
+  "arquivo": "solomon-1.webp",
+  "verbete": "solomon",
+  "legenda": "Os domínios de Salomão",
+  "largura": 760,
+  "altura": 1155
+ },
+ {
+  "arquivo": "tabernacle-1.webp",
+  "verbete": "tabernacle",
+  "legenda": "O tabernáculo no deserto",
+  "largura": 598,
+  "altura": 792
+ },
+ {
+  "arquivo": "tabernacle-2.webp",
+  "verbete": "tabernacle",
+  "legenda": "O tabernáculo descoberto",
+  "largura": 595,
+  "altura": 705
+ },
+ {
+  "arquivo": "tadmor-1.webp",
+  "verbete": "tadmor",
+  "legenda": "Ruínas de Tadmor (Palmira)",
+  "largura": 760,
+  "altura": 615
+ },
+ {
+  "arquivo": "teraphim-1.webp",
+  "verbete": "teraphim",
+  "legenda": "Terafins",
+  "largura": 295,
+  "altura": 938
+ },
+ {
+  "arquivo": "threshing-1.webp",
+  "verbete": "threshing",
+  "legenda": "Eira",
+  "largura": 528,
+  "altura": 352
+ },
+ {
+  "arquivo": "timbrel-1.webp",
+  "verbete": "timbrel",
+  "legenda": "Tamboril",
+  "largura": 371,
+  "altura": 475
+ },
+ {
+  "arquivo": "wailing-place-jews-1.webp",
+  "verbete": "wailing-place-jews",
+  "legenda": "O muro das lamentações",
+  "largura": 760,
+  "altura": 719
+ },
+ {
+  "arquivo": "wine-press-1.webp",
+  "verbete": "wine-press",
+  "legenda": "Lagar",
+  "largura": 492,
+  "altura": 558
+ },
+ {
+  "arquivo": "zoan-1.webp",
+  "verbete": "zoan",
+  "legenda": "Cabeça de esfinge de Zoã",
+  "largura": 505,
+  "altura": 655
+ }
+]

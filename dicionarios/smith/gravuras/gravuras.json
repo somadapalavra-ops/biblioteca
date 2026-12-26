@@ -1,0 +1,3075 @@
+[
+ {
+  "arquivo": "smith-absaloms-pillar-or-place-1.webp",
+  "verbete": "absaloms-pillar-or-place",
+  "legenda": "O chamado túmulo de Absalão",
+  "largura": 463,
+  "altura": 523
+ },
+ {
+  "arquivo": "smith-adder-1.webp",
+  "verbete": "adder",
+  "legenda": "Víbora do Egito",
+  "largura": 447,
+  "altura": 475
+ },
+ {
+  "arquivo": "smith-adder-2.webp",
+  "verbete": "adder",
+  "legenda": "Víbora",
+  "largura": 403,
+  "altura": 411
+ },
+ {
+  "arquivo": "smith-adder-3.webp",
+  "verbete": "adder",
+  "legenda": "Cerasta, a víbora-de-chifres",
+  "largura": 467,
+  "altura": 311
+ },
+ {
+  "arquivo": "smith-adoration-1.webp",
+  "verbete": "adoration",
+  "legenda": "Adoração: egípcios de hoje em oração",
+  "largura": 415,
+  "altura": 379
+ },
+ {
+  "arquivo": "smith-agriculture-1.webp",
+  "verbete": "agriculture",
+  "legenda": "Lavoura no Egito antigo",
+  "largura": 760,
+  "altura": 220
+ },
+ {
+  "arquivo": "smith-agriculture-2.webp",
+  "verbete": "agriculture",
+  "legenda": "Ceifa no Egito antigo",
+  "largura": 415,
+  "altura": 203
+ },
+ {
+  "arquivo": "smith-agriculture-3.webp",
+  "verbete": "agriculture",
+  "legenda": "Trenó de debulhar",
+  "largura": 451,
+  "altura": 195
+ },
+ {
+  "arquivo": "smith-alabaster-1.webp",
+  "verbete": "alabaster",
+  "legenda": "Vasos de alabastro",
+  "largura": 211,
+  "altura": 307
+ },
+ {
+  "arquivo": "smith-alexander-iii-1.webp",
+  "verbete": "alexander-iii",
+  "legenda": "Moeda de Lisímaco com a cabeça de Alexandre, o Grande",
+  "largura": 475,
+  "altura": 255
+ },
+ {
+  "arquivo": "smith-almond-tree-almond-1.webp",
+  "verbete": "almond-tree-almond",
+  "legenda": "Ramo e flor de amendoeira",
+  "largura": 415,
+  "altura": 431
+ },
+ {
+  "arquivo": "smith-aloes-lign-aloes-1.webp",
+  "verbete": "aloes-lign-aloes",
+  "legenda": "Aloés (Aquilaria agallocha)",
+  "largura": 399,
+  "altura": 555
+ },
+ {
+  "arquivo": "smith-altar-1.webp",
+  "verbete": "altar",
+  "legenda": "Altar, segundo a Mishná",
+  "largura": 283,
+  "altura": 399
+ },
+ {
+  "arquivo": "smith-altar-2.webp",
+  "verbete": "altar",
+  "legenda": "Altares antigos",
+  "largura": 331,
+  "altura": 367
+ },
+ {
+  "arquivo": "smith-amphipolis-1.webp",
+  "verbete": "amphipolis",
+  "legenda": "Anfípolis",
+  "largura": 715,
+  "altura": 427
+ },
+ {
+  "arquivo": "smith-anise-1.webp",
+  "verbete": "anise",
+  "legenda": "Erva-doce e endro",
+  "largura": 760,
+  "altura": 521
+ },
+ {
+  "arquivo": "smith-antioch-1.webp",
+  "verbete": "antioch",
+  "legenda": "Antioquia",
+  "largura": 760,
+  "altura": 324
+ },
+ {
+  "arquivo": "smith-antioch-2.webp",
+  "verbete": "antioch",
+  "legenda": "A porta de São Paulo, Antioquia",
+  "largura": 455,
+  "altura": 391
+ },
+ {
+  "arquivo": "smith-antioch-3.webp",
+  "verbete": "antioch",
+  "legenda": "Torre de Antioquia",
+  "largura": 323,
+  "altura": 403
+ },
+ {
+  "arquivo": "smith-antiochus-1.webp",
+  "verbete": "antiochus",
+  "legenda": "Moeda de Antíoco",
+  "largura": 291,
+  "altura": 275
+ },
+ {
+  "arquivo": "smith-antiochus-2.webp",
+  "verbete": "antiochus",
+  "legenda": "Moeda de Antíoco IV Epifânio",
+  "largura": 503,
+  "altura": 267
+ },
+ {
+  "arquivo": "smith-apes-1.webp",
+  "verbete": "apes",
+  "legenda": "Macaco, do mosaico de Preneste",
+  "largura": 439,
+  "altura": 291
+ },
+ {
+  "arquivo": "smith-ark-of-the-covenant-1.webp",
+  "verbete": "ark-of-the-covenant",
+  "legenda": "Arca egípcia",
+  "largura": 383,
+  "altura": 323
+ },
+ {
+  "arquivo": "smith-armlet-1.webp",
+  "verbete": "armlet",
+  "legenda": "Bracelete assírio",
+  "largura": 419,
+  "altura": 195
+ },
+ {
+  "arquivo": "smith-armlet-2.webp",
+  "verbete": "armlet",
+  "legenda": "Bracelete",
+  "largura": 291,
+  "altura": 239
+ },
+ {
+  "arquivo": "smith-army-1.webp",
+  "verbete": "army",
+  "legenda": "Falange egípcia",
+  "largura": 719,
+  "altura": 1083
+ },
+ {
+  "arquivo": "smith-army-2.webp",
+  "verbete": "army",
+  "legenda": "Soldados egípcios em marcha",
+  "largura": 760,
+  "altura": 622
+ },
+ {
+  "arquivo": "smith-asp-1.webp",
+  "verbete": "asp",
+  "legenda": "Naja do Egito",
+  "largura": 423,
+  "altura": 411
+ },
+ {
+  "arquivo": "smith-ass-1.webp",
+  "verbete": "ass",
+  "legenda": "Jumento selvagem da Síria",
+  "largura": 471,
+  "altura": 343
+ },
+ {
+  "arquivo": "smith-ass-2.webp",
+  "verbete": "ass",
+  "legenda": "Jumentos",
+  "largura": 475,
+  "altura": 371
+ },
+ {
+  "arquivo": "smith-ass-3.webp",
+  "verbete": "ass",
+  "legenda": "Asno selvagem",
+  "largura": 523,
+  "altura": 447
+ },
+ {
+  "arquivo": "smith-assos-or-assus-1.webp",
+  "verbete": "assos-or-assus",
+  "legenda": "Assôs",
+  "largura": 760,
+  "altura": 505
+ },
+ {
+  "arquivo": "smith-babel-1.webp",
+  "verbete": "babel",
+  "legenda": "Birs Nimrud, tradicional local da Torre de Babel",
+  "largura": 760,
+  "altura": 459
+ },
+ {
+  "arquivo": "smith-babylon-1.webp",
+  "verbete": "babylon",
+  "legenda": "Vista de Babil, Babilônia",
+  "largura": 760,
+  "altura": 279
+ },
+ {
+  "arquivo": "smith-babylon-2.webp",
+  "verbete": "babylon",
+  "legenda": "Ruínas da Babilônia",
+  "largura": 667,
+  "altura": 443
+ },
+ {
+  "arquivo": "smith-badger-skins-1.webp",
+  "verbete": "badger-skins",
+  "legenda": "Dugongo, provável animal das peles de texugo",
+  "largura": 479,
+  "altura": 491
+ },
+ {
+  "arquivo": "smith-balm-1.webp",
+  "verbete": "balm",
+  "legenda": "Bálsamo de Gileade (Amyris gileadensis)",
+  "largura": 574,
+  "altura": 986
+ },
+ {
+  "arquivo": "smith-basket-1.webp",
+  "verbete": "basket",
+  "legenda": "Cestos egípcios",
+  "largura": 483,
+  "altura": 295
+ },
+ {
+  "arquivo": "smith-basket-2.webp",
+  "verbete": "basket",
+  "legenda": "Cesto egípcio",
+  "largura": 171,
+  "altura": 191
+ },
+ {
+  "arquivo": "smith-bat-1.webp",
+  "verbete": "bat",
+  "legenda": "Morcego",
+  "largura": 491,
+  "altura": 351
+ },
+ {
+  "arquivo": "smith-bat-2.webp",
+  "verbete": "bat",
+  "legenda": "Morcegos",
+  "largura": 479,
+  "altura": 435
+ },
+ {
+  "arquivo": "smith-bear-1.webp",
+  "verbete": "bear",
+  "legenda": "Urso-sírio",
+  "largura": 688,
+  "altura": 491
+ },
+ {
+  "arquivo": "smith-bed-1.webp",
+  "verbete": "bed",
+  "legenda": "Apoio de cabeça egípcio",
+  "largura": 363,
+  "altura": 299
+ },
+ {
+  "arquivo": "smith-behemoth-1.webp",
+  "verbete": "behemoth",
+  "legenda": "Hipopótamo",
+  "largura": 491,
+  "altura": 307
+ },
+ {
+  "arquivo": "smith-behemoth-2.webp",
+  "verbete": "behemoth",
+  "legenda": "Caça ao hipopótamo no Egito antigo",
+  "largura": 760,
+  "altura": 668
+ },
+ {
+  "arquivo": "smith-bethlehem-1.webp",
+  "verbete": "bethlehem",
+  "legenda": "Belém",
+  "largura": 760,
+  "altura": 391
+ },
+ {
+  "arquivo": "smith-bithynia-1.webp",
+  "verbete": "bithynia",
+  "legenda": "Porta de Niceia, na Bitínia",
+  "largura": 739,
+  "altura": 531
+ },
+ {
+  "arquivo": "smith-bittern-1.webp",
+  "verbete": "bittern",
+  "legenda": "Abetouro",
+  "largura": 459,
+  "altura": 547
+ },
+ {
+  "arquivo": "smith-bottle-1.webp",
+  "verbete": "bottle",
+  "legenda": "Garrafas egípcias",
+  "largura": 451,
+  "altura": 359
+ },
+ {
+  "arquivo": "smith-bottle-2.webp",
+  "verbete": "bottle",
+  "legenda": "Garrafas antigas",
+  "largura": 327,
+  "altura": 251
+ },
+ {
+  "arquivo": "smith-bozrah-1.webp",
+  "verbete": "bozrah",
+  "legenda": "Bozra",
+  "largura": 760,
+  "altura": 518
+ },
+ {
+  "arquivo": "smith-bread-1.webp",
+  "verbete": "bread",
+  "legenda": "Egípcios carregando pão",
+  "largura": 487,
+  "altura": 435
+ },
+ {
+  "arquivo": "smith-brick-1.webp",
+  "verbete": "brick",
+  "legenda": "Fabricação de tijolos no Egito",
+  "largura": 647,
+  "altura": 379
+ },
+ {
+  "arquivo": "smith-caldron-1.webp",
+  "verbete": "caldron",
+  "legenda": "Caldeirão de bronze de Tebas",
+  "largura": 431,
+  "altura": 267
+ },
+ {
+  "arquivo": "smith-calf-1.webp",
+  "verbete": "calf",
+  "legenda": "Touro de bronze",
+  "largura": 163,
+  "altura": 235
+ },
+ {
+  "arquivo": "smith-camel-1.webp",
+  "verbete": "camel",
+  "legenda": "Camelos de duas corcovas (relevo assírio)",
+  "largura": 495,
+  "altura": 371
+ },
+ {
+  "arquivo": "smith-camel-2.webp",
+  "verbete": "camel",
+  "legenda": "Camelo árabe",
+  "largura": 435,
+  "altura": 423
+ },
+ {
+  "arquivo": "smith-camel-3.webp",
+  "verbete": "camel",
+  "legenda": "Camelo bactriano",
+  "largura": 423,
+  "altura": 419
+ },
+ {
+  "arquivo": "smith-camphire-1.webp",
+  "verbete": "camphire",
+  "legenda": "Hena (Lawsonia)",
+  "largura": 383,
+  "altura": 503
+ },
+ {
+  "arquivo": "smith-candlestick-1.webp",
+  "verbete": "candlestick",
+  "legenda": "O candelabro, do Arco de Tito",
+  "largura": 455,
+  "altura": 475
+ },
+ {
+  "arquivo": "smith-cart-1.webp",
+  "verbete": "cart",
+  "legenda": "Carro de bois",
+  "largura": 179,
+  "altura": 215
+ },
+ {
+  "arquivo": "smith-cedar-1.webp",
+  "verbete": "cedar",
+  "legenda": "Cedros do Líbano",
+  "largura": 760,
+  "altura": 583
+ },
+ {
+  "arquivo": "smith-chamois-1.webp",
+  "verbete": "chamois",
+  "legenda": "Carneiro-da-barbária",
+  "largura": 483,
+  "altura": 519
+ },
+ {
+  "arquivo": "smith-chariot-1.webp",
+  "verbete": "chariot",
+  "legenda": "Carro de guerra egípcio",
+  "largura": 547,
+  "altura": 691
+ },
+ {
+  "arquivo": "smith-chariot-2.webp",
+  "verbete": "chariot",
+  "legenda": "Carro de guerra assírio",
+  "largura": 467,
+  "altura": 295
+ },
+ {
+  "arquivo": "smith-chariot-3.webp",
+  "verbete": "chariot",
+  "legenda": "Carro de guerra assírio",
+  "largura": 475,
+  "altura": 295
+ },
+ {
+  "arquivo": "smith-cherub-1.webp",
+  "verbete": "cherub",
+  "legenda": "Animal alado egípcio",
+  "largura": 383,
+  "altura": 231
+ },
+ {
+  "arquivo": "smith-cherub-2.webp",
+  "verbete": "cherub",
+  "legenda": "Touro alado assírio",
+  "largura": 339,
+  "altura": 671
+ },
+ {
+  "arquivo": "smith-cherub-3.webp",
+  "verbete": "cherub",
+  "legenda": "Esfinge alada assíria",
+  "largura": 587,
+  "altura": 475
+ },
+ {
+  "arquivo": "smith-chest-1.webp",
+  "verbete": "chest",
+  "legenda": "Arca egípcia de Tebas",
+  "largura": 471,
+  "altura": 323
+ },
+ {
+  "arquivo": "smith-colosse-1.webp",
+  "verbete": "colosse",
+  "legenda": "Colossos",
+  "largura": 760,
+  "altura": 544
+ },
+ {
+  "arquivo": "smith-coney-1.webp",
+  "verbete": "coney",
+  "legenda": "Coelho-da-rocha (híraxe)",
+  "largura": 503,
+  "altura": 231
+ },
+ {
+  "arquivo": "smith-corinth-1.webp",
+  "verbete": "corinth",
+  "legenda": "Corinto",
+  "largura": 760,
+  "altura": 337
+ },
+ {
+  "arquivo": "smith-corinth-2.webp",
+  "verbete": "corinth",
+  "legenda": "Moeda de Corinto",
+  "largura": 415,
+  "altura": 199
+ },
+ {
+  "arquivo": "smith-cross-1.webp",
+  "verbete": "cross",
+  "legenda": "O lábaro de Constantino",
+  "largura": 163,
+  "altura": 515
+ },
+ {
+  "arquivo": "smith-crown-1.webp",
+  "verbete": "crown",
+  "legenda": "Coroas usadas pelos reis assírios",
+  "largura": 411,
+  "altura": 295
+ },
+ {
+  "arquivo": "smith-cup-1.webp",
+  "verbete": "cup",
+  "legenda": "Taças egípcias",
+  "largura": 615,
+  "altura": 223
+ },
+ {
+  "arquivo": "smith-cyrene-1.webp",
+  "verbete": "cyrene",
+  "legenda": "Moeda de Cirene",
+  "largura": 443,
+  "altura": 239
+ },
+ {
+  "arquivo": "smith-cyrus-1.webp",
+  "verbete": "cyrus",
+  "legenda": "Túmulo de Ciro em Murghab",
+  "largura": 760,
+  "altura": 493
+ },
+ {
+  "arquivo": "smith-dagon-1.webp",
+  "verbete": "dagon",
+  "legenda": "Deus-peixe, de Nimrud",
+  "largura": 307,
+  "altura": 763
+ },
+ {
+  "arquivo": "smith-damascus-1.webp",
+  "verbete": "damascus",
+  "legenda": "Damasco",
+  "largura": 760,
+  "altura": 376
+ },
+ {
+  "arquivo": "smith-dance-1.webp",
+  "verbete": "dance",
+  "legenda": "Dança no Egito antigo",
+  "largura": 431,
+  "altura": 831
+ },
+ {
+  "arquivo": "smith-demetrius-1.webp",
+  "verbete": "demetrius",
+  "legenda": "Moeda de Demétrio I",
+  "largura": 419,
+  "altura": 279
+ },
+ {
+  "arquivo": "smith-demetrius-2.webp",
+  "verbete": "demetrius",
+  "legenda": "Moeda de Demétrio II",
+  "largura": 443,
+  "altura": 271
+ },
+ {
+  "arquivo": "smith-denarius-1.webp",
+  "verbete": "denarius",
+  "legenda": "Denário de Tibério",
+  "largura": 191,
+  "altura": 187
+ },
+ {
+  "arquivo": "smith-denarius-2.webp",
+  "verbete": "denarius",
+  "legenda": "Denário de Tibério (verso)",
+  "largura": 191,
+  "altura": 187
+ },
+ {
+  "arquivo": "smith-diana-1.webp",
+  "verbete": "diana",
+  "legenda": "Moeda de Éfeso e Esmirna com Diana",
+  "largura": 471,
+  "altura": 207
+ },
+ {
+  "arquivo": "smith-dress-1.webp",
+  "verbete": "dress",
+  "legenda": "Egípcio de hoje",
+  "largura": 227,
+  "altura": 507
+ },
+ {
+  "arquivo": "smith-dress-2.webp",
+  "verbete": "dress",
+  "legenda": "Beduíno",
+  "largura": 267,
+  "altura": 563
+ },
+ {
+  "arquivo": "smith-dress-3.webp",
+  "verbete": "dress",
+  "legenda": "Veste oriental",
+  "largura": 223,
+  "altura": 523
+ },
+ {
+  "arquivo": "smith-dress-4.webp",
+  "verbete": "dress",
+  "legenda": "Mulher egípcia com véu",
+  "largura": 279,
+  "altura": 503
+ },
+ {
+  "arquivo": "smith-dress-5.webp",
+  "verbete": "dress",
+  "legenda": "Egípcios de hoje",
+  "largura": 331,
+  "altura": 535
+ },
+ {
+  "arquivo": "smith-dress-6.webp",
+  "verbete": "dress",
+  "legenda": "Mulher do campo carregando lenha",
+  "largura": 291,
+  "altura": 539
+ },
+ {
+  "arquivo": "smith-eagle-1.webp",
+  "verbete": "eagle",
+  "legenda": "Águia",
+  "largura": 475,
+  "altura": 531
+ },
+ {
+  "arquivo": "smith-earrings-1.webp",
+  "verbete": "earrings",
+  "legenda": "Brincos antigos",
+  "largura": 247,
+  "altura": 171
+ },
+ {
+  "arquivo": "smith-ebony-1.webp",
+  "verbete": "ebony",
+  "legenda": "Ébano",
+  "largura": 459,
+  "altura": 463
+ },
+ {
+  "arquivo": "smith-egypt-1.webp",
+  "verbete": "egypt",
+  "legenda": "Shaduf, o regador egípcio",
+  "largura": 223,
+  "altura": 363
+ },
+ {
+  "arquivo": "smith-egypt-2.webp",
+  "verbete": "egypt",
+  "legenda": "Celeiro egípcio",
+  "largura": 495,
+  "altura": 375
+ },
+ {
+  "arquivo": "smith-egypt-3.webp",
+  "verbete": "egypt",
+  "legenda": "Rei egípcio em seu carro",
+  "largura": 760,
+  "altura": 434
+ },
+ {
+  "arquivo": "smith-elam-1.webp",
+  "verbete": "elam",
+  "legenda": "Terra de Elão",
+  "largura": 760,
+  "altura": 441
+ },
+ {
+  "arquivo": "smith-embalming-1.webp",
+  "verbete": "embalming",
+  "legenda": "Enfaixando múmias e fazendo os caixões, no Egito",
+  "largura": 1000,
+  "altura": 490
+ },
+ {
+  "arquivo": "smith-ephesus-1.webp",
+  "verbete": "ephesus",
+  "legenda": "Local de Éfeso",
+  "largura": 760,
+  "altura": 406
+ },
+ {
+  "arquivo": "smith-ephesus-2.webp",
+  "verbete": "ephesus",
+  "legenda": "Planta do templo de Diana em Éfeso",
+  "largura": 455,
+  "altura": 835
+ },
+ {
+  "arquivo": "smith-ephesus-3.webp",
+  "verbete": "ephesus",
+  "legenda": "Moeda de Éfeso com o templo de Diana",
+  "largura": 515,
+  "altura": 239
+ },
+ {
+  "arquivo": "smith-ephesus-4.webp",
+  "verbete": "ephesus",
+  "legenda": "Teatro de Éfeso",
+  "largura": 760,
+  "altura": 477
+ },
+ {
+  "arquivo": "smith-esdraelon-1.webp",
+  "verbete": "esdraelon",
+  "legenda": "Planície de Esdrelom",
+  "largura": 760,
+  "altura": 311
+ },
+ {
+  "arquivo": "smith-fair-havens-1.webp",
+  "verbete": "fair-havens",
+  "legenda": "Bons Portos, em Creta",
+  "largura": 760,
+  "altura": 433
+ },
+ {
+  "arquivo": "smith-fallow-deer-1.webp",
+  "verbete": "fallow-deer",
+  "legenda": "Búbalo (Alcelaphus bubalis)",
+  "largura": 648,
+  "altura": 696
+ },
+ {
+  "arquivo": "smith-fig-fig-tree-1.webp",
+  "verbete": "fig-fig-tree",
+  "legenda": "Ramo e fruto da figueira",
+  "largura": 531,
+  "altura": 647
+ },
+ {
+  "arquivo": "smith-fitches-1.webp",
+  "verbete": "fitches",
+  "legenda": "Nigela (Nigella sativa)",
+  "largura": 463,
+  "altura": 443
+ },
+ {
+  "arquivo": "smith-flint-1.webp",
+  "verbete": "flint",
+  "legenda": "Facas de sílex",
+  "largura": 760,
+  "altura": 204
+ },
+ {
+  "arquivo": "smith-fountain-1.webp",
+  "verbete": "fountain",
+  "legenda": "A fonte de Nazaré",
+  "largura": 475,
+  "altura": 427
+ },
+ {
+  "arquivo": "smith-fountain-2.webp",
+  "verbete": "fountain",
+  "legenda": "A chamada fonte de Caná",
+  "largura": 491,
+  "altura": 315
+ },
+ {
+  "arquivo": "smith-fox-1.webp",
+  "verbete": "fox",
+  "legenda": "Chacal",
+  "largura": 467,
+  "altura": 299
+ },
+ {
+  "arquivo": "smith-fox-2.webp",
+  "verbete": "fox",
+  "legenda": "Raposa do Nilo",
+  "largura": 495,
+  "altura": 455
+ },
+ {
+  "arquivo": "smith-fox-3.webp",
+  "verbete": "fox",
+  "legenda": "Raposa da Síria",
+  "largura": 463,
+  "altura": 351
+ },
+ {
+  "arquivo": "smith-frontlets-or-phylacteries-1.webp",
+  "verbete": "frontlets-or-phylacteries",
+  "legenda": "Filactérios",
+  "largura": 239,
+  "altura": 407
+ },
+ {
+  "arquivo": "smith-fuller-1.webp",
+  "verbete": "fuller",
+  "legenda": "Pisoeiro egípcio",
+  "largura": 555,
+  "altura": 323
+ },
+ {
+  "arquivo": "smith-furnace-1.webp",
+  "verbete": "furnace",
+  "legenda": "Egípcio soprando o fogo da fornalha",
+  "largura": 255,
+  "altura": 160
+ },
+ {
+  "arquivo": "smith-gadara-1.webp",
+  "verbete": "gadara",
+  "legenda": "Um-Keis, a antiga Gadara",
+  "largura": 760,
+  "altura": 394
+ },
+ {
+  "arquivo": "smith-games-1.webp",
+  "verbete": "games",
+  "legenda": "Coroa dos Jogos Ístmicos",
+  "largura": 259,
+  "altura": 231
+ },
+ {
+  "arquivo": "smith-garden-1.webp",
+  "verbete": "garden",
+  "legenda": "Jardim egípcio",
+  "largura": 760,
+  "altura": 756
+ },
+ {
+  "arquivo": "smith-gate-1.webp",
+  "verbete": "gate",
+  "legenda": "A Porta Dourada de Jerusalém",
+  "largura": 455,
+  "altura": 435
+ },
+ {
+  "arquivo": "smith-gate-2.webp",
+  "verbete": "gate",
+  "legenda": "Porta de cidade assíria",
+  "largura": 219,
+  "altura": 171
+ },
+ {
+  "arquivo": "smith-gate-3.webp",
+  "verbete": "gate",
+  "legenda": "Porta com dobradiça de pino",
+  "largura": 355,
+  "altura": 319
+ },
+ {
+  "arquivo": "smith-gethsemane-1.webp",
+  "verbete": "gethsemane",
+  "legenda": "Oliveiras antigas no Getsêmani",
+  "largura": 760,
+  "altura": 494
+ },
+ {
+  "arquivo": "smith-giereagle-1.webp",
+  "verbete": "giereagle",
+  "legenda": "Abutre-do-egito",
+  "largura": 626,
+  "altura": 618
+ },
+ {
+  "arquivo": "smith-glass-1.webp",
+  "verbete": "glass",
+  "legenda": "Sopradores de vidro egípcios",
+  "largura": 760,
+  "altura": 497
+ },
+ {
+  "arquivo": "smith-goat-1.webp",
+  "verbete": "goat",
+  "legenda": "Cabra síria de orelhas longas",
+  "largura": 605,
+  "altura": 799
+ },
+ {
+  "arquivo": "smith-goat-2.webp",
+  "verbete": "goat",
+  "legenda": "Cabra-montês do monte Sinai",
+  "largura": 662,
+  "altura": 672
+ },
+ {
+  "arquivo": "smith-gourd-1.webp",
+  "verbete": "gourd",
+  "legenda": "Coloquíntida",
+  "largura": 625,
+  "altura": 783
+ },
+ {
+  "arquivo": "smith-gourd-2.webp",
+  "verbete": "gourd",
+  "legenda": "Mamona (Ricinus communis)",
+  "largura": 633,
+  "altura": 838
+ },
+ {
+  "arquivo": "smith-grove-1.webp",
+  "verbete": "grove",
+  "legenda": "A árvore sagrada simbólica dos assírios",
+  "largura": 760,
+  "altura": 359
+ },
+ {
+  "arquivo": "smith-hair-1.webp",
+  "verbete": "hair",
+  "legenda": "Penteados egípcios",
+  "largura": 616,
+  "altura": 542
+ },
+ {
+  "arquivo": "smith-hair-2.webp",
+  "verbete": "hair",
+  "legenda": "Peruca egípcia",
+  "largura": 425,
+  "altura": 434
+ },
+ {
+  "arquivo": "smith-hair-3.webp",
+  "verbete": "hair",
+  "legenda": "Perucas egípcias",
+  "largura": 666,
+  "altura": 242
+ },
+ {
+  "arquivo": "smith-hair-4.webp",
+  "verbete": "hair",
+  "legenda": "Modo grego de usar o cabelo",
+  "largura": 625,
+  "altura": 269
+ },
+ {
+  "arquivo": "smith-hamath-1.webp",
+  "verbete": "hamath",
+  "legenda": "Mapa da região de Hums, com a “entrada de Hamate”",
+  "largura": 731,
+  "altura": 1042
+ },
+ {
+  "arquivo": "smith-handicraft-1.webp",
+  "verbete": "handicraft",
+  "legenda": "Ourives egípcios",
+  "largura": 1000,
+  "altura": 447
+ },
+ {
+  "arquivo": "smith-handicraft-2.webp",
+  "verbete": "handicraft",
+  "legenda": "Ferramentas de um carpinteiro egípcio",
+  "largura": 840,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-handicraft-3.webp",
+  "verbete": "handicraft",
+  "legenda": "Folheando madeira e aplicando cola, no Egito",
+  "largura": 1000,
+  "altura": 263
+ },
+ {
+  "arquivo": "smith-handicraft-4.webp",
+  "verbete": "handicraft",
+  "legenda": "Carpinteiros egípcios",
+  "largura": 760,
+  "altura": 266
+ },
+ {
+  "arquivo": "smith-handicraft-5.webp",
+  "verbete": "handicraft",
+  "legenda": "Pedreiros egípcios nivelando e esquadrejando a pedra",
+  "largura": 812,
+  "altura": 1108
+ },
+ {
+  "arquivo": "smith-handicraft-6.webp",
+  "verbete": "handicraft",
+  "legenda": "Maçarico egípcio",
+  "largura": 615,
+  "altura": 418
+ },
+ {
+  "arquivo": "smith-hare-1.webp",
+  "verbete": "hare",
+  "legenda": "Lebre do monte Sinai",
+  "largura": 646,
+  "altura": 551
+ },
+ {
+  "arquivo": "smith-hare-2.webp",
+  "verbete": "hare",
+  "legenda": "Lebre do monte Líbano",
+  "largura": 650,
+  "altura": 590
+ },
+ {
+  "arquivo": "smith-harp-1.webp",
+  "verbete": "harp",
+  "legenda": "Harpa egípcia",
+  "largura": 459,
+  "altura": 598
+ },
+ {
+  "arquivo": "smith-harp-2.webp",
+  "verbete": "harp",
+  "legenda": "Harpas assírias",
+  "largura": 477,
+  "altura": 688
+ },
+ {
+  "arquivo": "smith-harp-3.webp",
+  "verbete": "harp",
+  "legenda": "Harpista egípcio, de um túmulo em Tebas",
+  "largura": 467,
+  "altura": 592
+ },
+ {
+  "arquivo": "smith-hart-1.webp",
+  "verbete": "hart",
+  "legenda": "Veado-da-barbária",
+  "largura": 631,
+  "altura": 867
+ },
+ {
+  "arquivo": "smith-hawk-1.webp",
+  "verbete": "hawk",
+  "legenda": "Falcão-sacre",
+  "largura": 600,
+  "altura": 784
+ },
+ {
+  "arquivo": "smith-headdress-1.webp",
+  "verbete": "headdress",
+  "legenda": "O keffiyeh, cobertura de cabeça beduína",
+  "largura": 441,
+  "altura": 509
+ },
+ {
+  "arquivo": "smith-headdress-2.webp",
+  "verbete": "headdress",
+  "legenda": "Coberturas de cabeça sírias e egípcias do século 19",
+  "largura": 608,
+  "altura": 702
+ },
+ {
+  "arquivo": "smith-headdress-3.webp",
+  "verbete": "headdress",
+  "legenda": "Adornos de cabeça egípcios do século 19",
+  "largura": 559,
+  "altura": 708
+ },
+ {
+  "arquivo": "smith-hebron-1.webp",
+  "verbete": "hebron",
+  "legenda": "A cidade de Hebrom",
+  "largura": 1000,
+  "altura": 579
+ },
+ {
+  "arquivo": "smith-helmet-1.webp",
+  "verbete": "helmet",
+  "legenda": "Capacetes assírios",
+  "largura": 203,
+  "altura": 287
+ },
+ {
+  "arquivo": "smith-helmet-2.webp",
+  "verbete": "helmet",
+  "legenda": "Capacete",
+  "largura": 175,
+  "altura": 255
+ },
+ {
+  "arquivo": "smith-herd-1.webp",
+  "verbete": "herd",
+  "legenda": "Curral egípcio",
+  "largura": 760,
+  "altura": 184
+ },
+ {
+  "arquivo": "smith-herd-2.webp",
+  "verbete": "herd",
+  "legenda": "Boiadeiro egípcio, em relevo antigo",
+  "largura": 760,
+  "altura": 427
+ },
+ {
+  "arquivo": "smith-herod-1.webp",
+  "verbete": "herod",
+  "legenda": "Moeda de cobre de Herodes, o Grande",
+  "largura": 500,
+  "altura": 192
+ },
+ {
+  "arquivo": "smith-herod-2.webp",
+  "verbete": "herod",
+  "legenda": "Moeda de Herodes Agripa II, com Tito",
+  "largura": 683,
+  "altura": 300
+ },
+ {
+  "arquivo": "smith-high-places6813-priest-1.webp",
+  "verbete": "high-places6813-priest",
+  "legenda": "Sumo sacerdote",
+  "largura": 649,
+  "altura": 842
+ },
+ {
+  "arquivo": "smith-hook-hooks-1.webp",
+  "verbete": "hook-hooks",
+  "legenda": "Gancho assírio",
+  "largura": 520,
+  "altura": 186
+ },
+ {
+  "arquivo": "smith-hor-1.webp",
+  "verbete": "hor",
+  "legenda": "O cume do monte Hor",
+  "largura": 760,
+  "altura": 558
+ },
+ {
+  "arquivo": "smith-horn-1.webp",
+  "verbete": "horn",
+  "legenda": "Cabelos enfeitados com chifres de búfalo, na África do Sul",
+  "largura": 653,
+  "altura": 258
+ },
+ {
+  "arquivo": "smith-horn-2.webp",
+  "verbete": "horn",
+  "legenda": "Orientais do século 19 com enfeites em forma de chifre",
+  "largura": 671,
+  "altura": 525
+ },
+ {
+  "arquivo": "smith-horse-1.webp",
+  "verbete": "horse",
+  "legenda": "Arreios de cavalo assírio",
+  "largura": 454,
+  "altura": 633
+ },
+ {
+  "arquivo": "smith-house-1.webp",
+  "verbete": "house",
+  "legenda": "Casa nestoriana, com plataformas no telhado para dormir",
+  "largura": 650,
+  "altura": 700
+ },
+ {
+  "arquivo": "smith-house-2.webp",
+  "verbete": "house",
+  "legenda": "Pátio interno de uma casa no Cairo",
+  "largura": 462,
+  "altura": 765
+ },
+ {
+  "arquivo": "smith-house-3.webp",
+  "verbete": "house",
+  "legenda": "Entrada de uma casa no Cairo",
+  "largura": 433,
+  "altura": 742
+ },
+ {
+  "arquivo": "smith-house-4.webp",
+  "verbete": "house",
+  "legenda": "Sala (ka’ah) de uma casa no Cairo",
+  "largura": 483,
+  "altura": 778
+ },
+ {
+  "arquivo": "smith-house-5.webp",
+  "verbete": "house",
+  "legenda": "Pátio de uma casa em Antioquia",
+  "largura": 688,
+  "altura": 462
+ },
+ {
+  "arquivo": "smith-house-6.webp",
+  "verbete": "house",
+  "legenda": "Interior de uma casa em Damasco",
+  "largura": 632,
+  "altura": 496
+ },
+ {
+  "arquivo": "smith-house-7.webp",
+  "verbete": "house",
+  "legenda": "Casa numa rua do Cairo",
+  "largura": 374,
+  "altura": 925
+ },
+ {
+  "arquivo": "smith-husks-1.webp",
+  "verbete": "husks",
+  "legenda": "Alfarrobeira (Ceratonia siliqua), a provável “comida dos porcos”",
+  "largura": 748,
+  "altura": 996
+ },
+ {
+  "arquivo": "smith-hyssop-1.webp",
+  "verbete": "hyssop",
+  "legenda": "Hissopo (uma espécie de orégano)",
+  "largura": 299,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-iconium-1.webp",
+  "verbete": "iconium",
+  "legenda": "Icônio (Konya)",
+  "largura": 760,
+  "altura": 437
+ },
+ {
+  "arquivo": "smith-inn-1.webp",
+  "verbete": "inn",
+  "legenda": "Hospedaria oriental, ou caravançarai",
+  "largura": 760,
+  "altura": 379
+ },
+ {
+  "arquivo": "smith-jericho-1.webp",
+  "verbete": "jericho",
+  "legenda": "Jericó",
+  "largura": 760,
+  "altura": 505
+ },
+ {
+  "arquivo": "smith-jerusalem-1.webp",
+  "verbete": "jerusalem",
+  "legenda": "Jerusalém",
+  "largura": 683,
+  "altura": 491
+ },
+ {
+  "arquivo": "smith-jerusalem-2.webp",
+  "verbete": "jerusalem",
+  "legenda": "Vista geral de Jerusalém",
+  "largura": 1000,
+  "altura": 571
+ },
+ {
+  "arquivo": "smith-jerusalem-3.webp",
+  "verbete": "jerusalem",
+  "legenda": "O Muro das Lamentações",
+  "largura": 675,
+  "altura": 608
+ },
+ {
+  "arquivo": "smith-jerusalem-4.webp",
+  "verbete": "jerusalem",
+  "legenda": "O canto leste da muralha sul de Jerusalém e o monte das Oliveiras",
+  "largura": 939,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-jerusalem-5.webp",
+  "verbete": "jerusalem",
+  "legenda": "Planta de Jerusalém",
+  "largura": 761,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-jerusalem-6.webp",
+  "verbete": "jerusalem",
+  "legenda": "Restos do arco da ponte, no canto sudoeste do Haram",
+  "largura": 700,
+  "altura": 600
+ },
+ {
+  "arquivo": "smith-jerusalem-7.webp",
+  "verbete": "jerusalem",
+  "legenda": "Interior da Porta Dourada",
+  "largura": 687,
+  "altura": 591
+ },
+ {
+  "arquivo": "smith-jerusalem-8.webp",
+  "verbete": "jerusalem",
+  "legenda": "Porta antiga na muralha sul do Haram",
+  "largura": 675,
+  "altura": 981
+ },
+ {
+  "arquivo": "smith-jerusalem-9.webp",
+  "verbete": "jerusalem",
+  "legenda": "Medalha de Vespasiano pela tomada de Jerusalém",
+  "largura": 760,
+  "altura": 351
+ },
+ {
+  "arquivo": "smith-jerusalem-10.webp",
+  "verbete": "jerusalem",
+  "legenda": "Corte das abóbadas do canto sudeste do Haram",
+  "largura": 1000,
+  "altura": 413
+ },
+ {
+  "arquivo": "smith-jerusalem-11.webp",
+  "verbete": "jerusalem",
+  "legenda": "Planta da área do Haram, em Jerusalém",
+  "largura": 779,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-jerusalem-12.webp",
+  "verbete": "jerusalem",
+  "legenda": "Planta de Jerusalém no século 12",
+  "largura": 955,
+  "altura": 1011
+ },
+ {
+  "arquivo": "smith-jordan-1.webp",
+  "verbete": "jordan",
+  "legenda": "O Jordão, na estrada de Nablus a es-Salt",
+  "largura": 760,
+  "altura": 518
+ },
+ {
+  "arquivo": "smith-key-1.webp",
+  "verbete": "key",
+  "legenda": "Chave de ferro, de Tebas",
+  "largura": 606,
+  "altura": 164
+ },
+ {
+  "arquivo": "smith-kirjathjearim-1.webp",
+  "verbete": "kirjathjearim",
+  "legenda": "Quiriate-Jearim",
+  "largura": 760,
+  "altura": 436
+ },
+ {
+  "arquivo": "smith-kite-1.webp",
+  "verbete": "kite",
+  "legenda": "Milhano",
+  "largura": 416,
+  "altura": 631
+ },
+ {
+  "arquivo": "smith-knife-1.webp",
+  "verbete": "knife",
+  "legenda": "Facas egípcias de sílex",
+  "largura": 636,
+  "altura": 522
+ },
+ {
+  "arquivo": "smith-knife-2.webp",
+  "verbete": "knife",
+  "legenda": "Uso da faca no Egito antigo",
+  "largura": 622,
+  "altura": 443
+ },
+ {
+  "arquivo": "smith-knife-3.webp",
+  "verbete": "knife",
+  "legenda": "Facas assírias",
+  "largura": 448,
+  "altura": 421
+ },
+ {
+  "arquivo": "smith-knop-1.webp",
+  "verbete": "knop",
+  "legenda": "Ornamento de uma laje de Kouyunjik (Nínive)",
+  "largura": 678,
+  "altura": 296
+ },
+ {
+  "arquivo": "smith-lachish-1.webp",
+  "verbete": "lachish",
+  "legenda": "A cidade de Laquis resistindo ao ataque de Senaqueribe",
+  "largura": 760,
+  "altura": 323
+ },
+ {
+  "arquivo": "smith-lachish-2.webp",
+  "verbete": "lachish",
+  "legenda": "Planta de Laquis (?) depois da captura, em relevo assírio",
+  "largura": 760,
+  "altura": 503
+ },
+ {
+  "arquivo": "smith-lachish-3.webp",
+  "verbete": "lachish",
+  "legenda": "Cativos judeus de Laquis (relevo de Kouyunjik)",
+  "largura": 760,
+  "altura": 593
+ },
+ {
+  "arquivo": "smith-lamp-1.webp",
+  "verbete": "lamp",
+  "legenda": "Lâmpada egípcia",
+  "largura": 356,
+  "altura": 249
+ },
+ {
+  "arquivo": "smith-lantern-1.webp",
+  "verbete": "lantern",
+  "legenda": "Lanterna suspensa egípcia",
+  "largura": 473,
+  "altura": 655
+ },
+ {
+  "arquivo": "smith-laodicea-1.webp",
+  "verbete": "laodicea",
+  "legenda": "Laodiceia",
+  "largura": 760,
+  "altura": 478
+ },
+ {
+  "arquivo": "smith-lapwing-1.webp",
+  "verbete": "lapwing",
+  "legenda": "Poupa",
+  "largura": 607,
+  "altura": 525
+ },
+ {
+  "arquivo": "smith-laver-1.webp",
+  "verbete": "laver",
+  "legenda": "Reconstituição da pia do templo (desenho conjectural)",
+  "largura": 614,
+  "altura": 1052
+ },
+ {
+  "arquivo": "smith-lebanon-1.webp",
+  "verbete": "lebanon",
+  "legenda": "O Líbano",
+  "largura": 760,
+  "altura": 422
+ },
+ {
+  "arquivo": "smith-leeks-1.webp",
+  "verbete": "leeks",
+  "legenda": "Alho-poró (Allium porrum)",
+  "largura": 526,
+  "altura": 734
+ },
+ {
+  "arquivo": "smith-leeks-2.webp",
+  "verbete": "leeks",
+  "legenda": "Feno-grego (Trigonella foenum-graecum)",
+  "largura": 469,
+  "altura": 647
+ },
+ {
+  "arquivo": "smith-lentils-1.webp",
+  "verbete": "lentils",
+  "legenda": "Lentilha",
+  "largura": 450,
+  "altura": 687
+ },
+ {
+  "arquivo": "smith-lentils-2.webp",
+  "verbete": "lentils",
+  "legenda": "Egípcios cozinhando lentilhas",
+  "largura": 513,
+  "altura": 412
+ },
+ {
+  "arquivo": "smith-leopard-1.webp",
+  "verbete": "leopard",
+  "legenda": "Leopardo",
+  "largura": 617,
+  "altura": 405
+ },
+ {
+  "arquivo": "smith-leviathan-1.webp",
+  "verbete": "leviathan",
+  "legenda": "Crocodilo do Nilo",
+  "largura": 643,
+  "altura": 444
+ },
+ {
+  "arquivo": "smith-lily-1.webp",
+  "verbete": "lily",
+  "legenda": "Lírio-vermelho (Lilium chalcedonicum)",
+  "largura": 490,
+  "altura": 711
+ },
+ {
+  "arquivo": "smith-lily-2.webp",
+  "verbete": "lily",
+  "legenda": "Lírio-branco (Lilium candidum)",
+  "largura": 498,
+  "altura": 734
+ },
+ {
+  "arquivo": "smith-lion-1.webp",
+  "verbete": "lion",
+  "legenda": "Leão persa",
+  "largura": 702,
+  "altura": 395
+ },
+ {
+  "arquivo": "smith-lion-2.webp",
+  "verbete": "lion",
+  "legenda": "Leão-da-barbária",
+  "largura": 666,
+  "altura": 619
+ },
+ {
+  "arquivo": "smith-lion-3.webp",
+  "verbete": "lion",
+  "legenda": "Caça com leão no Egito antigo",
+  "largura": 537,
+  "altura": 234
+ },
+ {
+  "arquivo": "smith-lizard-1.webp",
+  "verbete": "lizard",
+  "legenda": "Lagartixa (geco)",
+  "largura": 654,
+  "altura": 489
+ },
+ {
+  "arquivo": "smith-lizard-2.webp",
+  "verbete": "lizard",
+  "legenda": "Patas da lagartixa",
+  "largura": 645,
+  "altura": 361
+ },
+ {
+  "arquivo": "smith-locust-1.webp",
+  "verbete": "locust",
+  "legenda": "Gafanhoto-migratório (Oedipoda migratoria)",
+  "largura": 663,
+  "altura": 231
+ },
+ {
+  "arquivo": "smith-locust-2.webp",
+  "verbete": "locust",
+  "legenda": "Gafanhoto de asas abertas",
+  "largura": 411,
+  "altura": 557
+ },
+ {
+  "arquivo": "smith-locust-3.webp",
+  "verbete": "locust",
+  "legenda": "Gafanhoto",
+  "largura": 660,
+  "altura": 208
+ },
+ {
+  "arquivo": "smith-locust-4.webp",
+  "verbete": "locust",
+  "legenda": "Gafanhoto Truxalis nasuta",
+  "largura": 630,
+  "altura": 311
+ },
+ {
+  "arquivo": "smith-locust-5.webp",
+  "verbete": "locust",
+  "legenda": "Gafanhoto em voo",
+  "largura": 641,
+  "altura": 562
+ },
+ {
+  "arquivo": "smith-locust-6.webp",
+  "verbete": "locust",
+  "legenda": "Estorninho-rosado, ave que devora gafanhotos",
+  "largura": 618,
+  "altura": 428
+ },
+ {
+  "arquivo": "smith-ludim-1.webp",
+  "verbete": "ludim",
+  "legenda": "Moeda fenícia, com galé diante de uma cidade",
+  "largura": 736,
+  "altura": 397
+ },
+ {
+  "arquivo": "smith-lydda-1.webp",
+  "verbete": "lydda",
+  "legenda": "Lida: ruínas da igreja de São Jorge",
+  "largura": 760,
+  "altura": 367
+ },
+ {
+  "arquivo": "smith-macedonia-1.webp",
+  "verbete": "macedonia",
+  "legenda": "Moeda da Macedônia",
+  "largura": 628,
+  "altura": 308
+ },
+ {
+  "arquivo": "smith-macedonia-2.webp",
+  "verbete": "macedonia",
+  "legenda": "Moeda de Perseu, rei da Macedônia",
+  "largura": 760,
+  "altura": 341
+ },
+ {
+  "arquivo": "smith-machpelah-1.webp",
+  "verbete": "machpelah",
+  "legenda": "A mesquita de Hebrom, sobre a caverna de Macpela",
+  "largura": 760,
+  "altura": 438
+ },
+ {
+  "arquivo": "smith-magog-1.webp",
+  "verbete": "magog",
+  "legenda": "Cavaleiro cita",
+  "largura": 579,
+  "altura": 470
+ },
+ {
+  "arquivo": "smith-mallows-1.webp",
+  "verbete": "mallows",
+  "legenda": "Malva-dos-judeus (Corchorus olitorius)",
+  "largura": 574,
+  "altura": 730
+ },
+ {
+  "arquivo": "smith-mallows-2.webp",
+  "verbete": "mallows",
+  "legenda": "Salgadeira (Atriplex halimus)",
+  "largura": 363,
+  "altura": 869
+ },
+ {
+  "arquivo": "smith-mandrakes-1.webp",
+  "verbete": "mandrakes",
+  "legenda": "Mandrágora",
+  "largura": 555,
+  "altura": 1017
+ },
+ {
+  "arquivo": "smith-manna-1.webp",
+  "verbete": "manna",
+  "legenda": "Tamargueira (Tamarix gallica)",
+  "largura": 576,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-manna-2.webp",
+  "verbete": "manna",
+  "legenda": "Alhagi, o espinheiro-dos-camelos",
+  "largura": 541,
+  "altura": 1126
+ },
+ {
+  "arquivo": "smith-marriage-1.webp",
+  "verbete": "marriage",
+  "legenda": "Lanterna suspensa num casamento egípcio do século 19",
+  "largura": 657,
+  "altura": 835
+ },
+ {
+  "arquivo": "smith-mattock-1.webp",
+  "verbete": "mattock",
+  "legenda": "Enxadas egípcias",
+  "largura": 665,
+  "altura": 701
+ },
+ {
+  "arquivo": "smith-meals-1.webp",
+  "verbete": "meals",
+  "legenda": "Jantar no Egito antigo",
+  "largura": 760,
+  "altura": 371
+ },
+ {
+  "arquivo": "smith-meals-2.webp",
+  "verbete": "meals",
+  "legenda": "Lavando as mãos antes ou depois da refeição",
+  "largura": 673,
+  "altura": 588
+ },
+ {
+  "arquivo": "smith-meals-3.webp",
+  "verbete": "meals",
+  "legenda": "Uma refeição no Egito do século 19",
+  "largura": 653,
+  "altura": 741
+ },
+ {
+  "arquivo": "smith-medes-media-1.webp",
+  "verbete": "medes-media",
+  "legenda": "Veste meda, segundo os monumentos",
+  "largura": 337,
+  "altura": 896
+ },
+ {
+  "arquivo": "smith-medicine-1.webp",
+  "verbete": "medicine",
+  "legenda": "Médicos (ou barbeiros?) e pacientes no Egito antigo",
+  "largura": 760,
+  "altura": 409
+ },
+ {
+  "arquivo": "smith-medicine-2.webp",
+  "verbete": "medicine",
+  "legenda": "Ex-votos egípcios por curas",
+  "largura": 760,
+  "altura": 464
+ },
+ {
+  "arquivo": "smith-melita-1.webp",
+  "verbete": "melita",
+  "legenda": "Carta de parte da costa de Malta, com a baía de São Paulo",
+  "largura": 474,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-melons-1.webp",
+  "verbete": "melons",
+  "legenda": "Melancia",
+  "largura": 601,
+  "altura": 703
+ },
+ {
+  "arquivo": "smith-melons-2.webp",
+  "verbete": "melons",
+  "legenda": "Melão",
+  "largura": 699,
+  "altura": 594
+ },
+ {
+  "arquivo": "smith-memphis-1.webp",
+  "verbete": "memphis",
+  "legenda": "A esfinge e as pirâmides de Mênfis",
+  "largura": 760,
+  "altura": 482
+ },
+ {
+  "arquivo": "smith-mesopotamia-1.webp",
+  "verbete": "mesopotamia",
+  "legenda": "Rio Araxes, na Mesopotâmia",
+  "largura": 723,
+  "altura": 403
+ },
+ {
+  "arquivo": "smith-miletus-1.webp",
+  "verbete": "miletus",
+  "legenda": "Ruínas do templo de Apolo em Mileto",
+  "largura": 760,
+  "altura": 365
+ },
+ {
+  "arquivo": "smith-millet-1.webp",
+  "verbete": "millet",
+  "legenda": "Painço (Panicum miliaceum)",
+  "largura": 587,
+  "altura": 736
+ },
+ {
+  "arquivo": "smith-millet-2.webp",
+  "verbete": "millet",
+  "legenda": "Sorgo (Sorghum vulgare)",
+  "largura": 369,
+  "altura": 1089
+ },
+ {
+  "arquivo": "smith-mint-1.webp",
+  "verbete": "mint",
+  "legenda": "Hortelã",
+  "largura": 493,
+  "altura": 750
+ },
+ {
+  "arquivo": "smith-mirror-1.webp",
+  "verbete": "mirror",
+  "legenda": "Espelhos egípcios",
+  "largura": 760,
+  "altura": 476
+ },
+ {
+  "arquivo": "smith-mirror-2.webp",
+  "verbete": "mirror",
+  "legenda": "Espelho egípcio",
+  "largura": 423,
+  "altura": 691
+ },
+ {
+  "arquivo": "smith-mirror-3.webp",
+  "verbete": "mirror",
+  "legenda": "Espelho egípcio com a base do cabo",
+  "largura": 488,
+  "altura": 796
+ },
+ {
+  "arquivo": "smith-mole-1.webp",
+  "verbete": "mole",
+  "legenda": "Camaleão",
+  "largura": 678,
+  "altura": 321
+ },
+ {
+  "arquivo": "smith-money-1.webp",
+  "verbete": "money",
+  "legenda": "Darico, moeda de ouro persa",
+  "largura": 503,
+  "altura": 203
+ },
+ {
+  "arquivo": "smith-money-2.webp",
+  "verbete": "money",
+  "legenda": "Meio siclo de prata, ano 1",
+  "largura": 522,
+  "altura": 257
+ },
+ {
+  "arquivo": "smith-money-3.webp",
+  "verbete": "money",
+  "legenda": "Siclo de Israel, de prata, ano 3",
+  "largura": 601,
+  "altura": 296
+ },
+ {
+  "arquivo": "smith-money-4.webp",
+  "verbete": "money",
+  "legenda": "Quarto de siclo de cobre, ano 4: “Da redenção de Sião”",
+  "largura": 585,
+  "altura": 287
+ },
+ {
+  "arquivo": "smith-money-5.webp",
+  "verbete": "money",
+  "legenda": "Moeda de Agripa",
+  "largura": 471,
+  "altura": 256
+ },
+ {
+  "arquivo": "smith-money-6.webp",
+  "verbete": "money",
+  "legenda": "Moeda da revolta judaica: “A liberdade de Sião”",
+  "largura": 498,
+  "altura": 219
+ },
+ {
+  "arquivo": "smith-money-7.webp",
+  "verbete": "money",
+  "legenda": "Siclo de Barcoquebas, com um templo",
+  "largura": 657,
+  "altura": 304
+ },
+ {
+  "arquivo": "smith-moth-1.webp",
+  "verbete": "moth",
+  "legenda": "Traça-das-roupas, com larva e casulos",
+  "largura": 695,
+  "altura": 331
+ },
+ {
+  "arquivo": "smith-mourning-1.webp",
+  "verbete": "mourning",
+  "legenda": "Moedas de Vespasiano: a Judeia de luto no cativeiro",
+  "largura": 760,
+  "altura": 247
+ },
+ {
+  "arquivo": "smith-musical-instruments-of-the-hebrews-1.webp",
+  "verbete": "musical-instruments-of-the-hebrews",
+  "legenda": "Sistro, instrumento musical egípcio",
+  "largura": 163,
+  "altura": 201
+ },
+ {
+  "arquivo": "smith-mustard-1.webp",
+  "verbete": "mustard",
+  "legenda": "Salvadora persica, uma das candidatas a mostardeira",
+  "largura": 677,
+  "altura": 870
+ },
+ {
+  "arquivo": "smith-mustard-2.webp",
+  "verbete": "mustard",
+  "legenda": "Mostarda-preta (Sinapis nigra)",
+  "largura": 632,
+  "altura": 891
+ },
+ {
+  "arquivo": "smith-myrrh-1.webp",
+  "verbete": "myrrh",
+  "legenda": "Ramo da árvore da mirra",
+  "largura": 462,
+  "altura": 817
+ },
+ {
+  "arquivo": "smith-myrrh-2.webp",
+  "verbete": "myrrh",
+  "legenda": "Esteva-de-creta (Cistus creticus), que produz o ládano",
+  "largura": 639,
+  "altura": 1146
+ },
+ {
+  "arquivo": "smith-myrtle-1.webp",
+  "verbete": "myrtle",
+  "legenda": "Murta (Myrtus communis)",
+  "largura": 489,
+  "altura": 806
+ },
+ {
+  "arquivo": "smith-net-1.webp",
+  "verbete": "net",
+  "legenda": "Rede de pesca egípcia",
+  "largura": 499,
+  "altura": 291
+ },
+ {
+  "arquivo": "smith-net-2.webp",
+  "verbete": "net",
+  "legenda": "Rede de arrasto egípcia",
+  "largura": 424,
+  "altura": 1014
+ },
+ {
+  "arquivo": "smith-new-testament-1.webp",
+  "verbete": "new-testament",
+  "legenda": "Manuscrito grego do Evangelho de João (Harley 5598)",
+  "largura": 760,
+  "altura": 664
+ },
+ {
+  "arquivo": "smith-nineveh-4.webp",
+  "verbete": "nineveh",
+  "legenda": "Entrada do palácio de Kouyunjik, em Nínive",
+  "largura": 1000,
+  "altura": 329
+ },
+ {
+  "arquivo": "smith-nineveh-3.webp",
+  "verbete": "nineveh",
+  "legenda": "O monte de Nimrud",
+  "largura": 1000,
+  "altura": 392
+ },
+ {
+  "arquivo": "smith-nineveh-1.webp",
+  "verbete": "nineveh",
+  "legenda": "Mapa das ruínas que compõem a antiga Nínive",
+  "largura": 832,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-nineveh-2.webp",
+  "verbete": "nineveh",
+  "legenda": "Planta de Kouyunjik e Nebi Yunus",
+  "largura": 760,
+  "altura": 856
+ },
+ {
+  "arquivo": "smith-nineveh-5.webp",
+  "verbete": "nineveh",
+  "legenda": "Rei assírio num banquete (relevo de Kouyunjik)",
+  "largura": 1000,
+  "altura": 424
+ },
+ {
+  "arquivo": "smith-nineveh-6.webp",
+  "verbete": "nineveh",
+  "legenda": "Divindade alada assíria",
+  "largura": 564,
+  "altura": 325
+ },
+ {
+  "arquivo": "smith-nineveh-7.webp",
+  "verbete": "nineveh",
+  "legenda": "Globo alado",
+  "largura": 735,
+  "altura": 356
+ },
+ {
+  "arquivo": "smith-nineveh-8.webp",
+  "verbete": "nineveh",
+  "legenda": "Impressões dos selos dos reis da Assíria e do Egito",
+  "largura": 598,
+  "altura": 418
+ },
+ {
+  "arquivo": "smith-noah-1.webp",
+  "verbete": "noah",
+  "legenda": "Moeda de Apameia, na Frígia, representando o Dilúvio",
+  "largura": 412,
+  "altura": 414
+ },
+ {
+  "arquivo": "smith-nuts-1.webp",
+  "verbete": "nuts",
+  "legenda": "Pistacheira (Pistacia vera)",
+  "largura": 621,
+  "altura": 878
+ },
+ {
+  "arquivo": "smith-oak-1.webp",
+  "verbete": "oak",
+  "legenda": "Ramo de carvalho com bolotas",
+  "largura": 621,
+  "altura": 694
+ },
+ {
+  "arquivo": "smith-oak-2.webp",
+  "verbete": "oak",
+  "legenda": "Carvalho (Quercus aegilops)",
+  "largura": 598,
+  "altura": 796
+ },
+ {
+  "arquivo": "smith-oil-tree-1.webp",
+  "verbete": "oil-tree",
+  "legenda": "Balanites aegyptiaca",
+  "largura": 579,
+  "altura": 933
+ },
+ {
+  "arquivo": "smith-onycha-1.webp",
+  "verbete": "onycha",
+  "legenda": "Conchas de estrombo",
+  "largura": 571,
+  "altura": 304
+ },
+ {
+  "arquivo": "smith-osprey-1.webp",
+  "verbete": "osprey",
+  "legenda": "Águia-pescadora (Pandion haliaetus)",
+  "largura": 636,
+  "altura": 539
+ },
+ {
+  "arquivo": "smith-osprey-2.webp",
+  "verbete": "osprey",
+  "legenda": "Águia-cobreira (Circaetus gallicus)",
+  "largura": 654,
+  "altura": 670
+ },
+ {
+  "arquivo": "smith-ossifrage-1.webp",
+  "verbete": "ossifrage",
+  "legenda": "Abutre-barbudo (Gypaetus barbatus)",
+  "largura": 548,
+  "altura": 885
+ },
+ {
+  "arquivo": "smith-ostrich-1.webp",
+  "verbete": "ostrich",
+  "legenda": "Avestruz",
+  "largura": 624,
+  "altura": 769
+ },
+ {
+  "arquivo": "smith-oven-1.webp",
+  "verbete": "oven",
+  "legenda": "Forno egípcio",
+  "largura": 311,
+  "altura": 431
+ },
+ {
+  "arquivo": "smith-owl-1.webp",
+  "verbete": "owl",
+  "legenda": "Bufo egípcio (Otus ascalaphus)",
+  "largura": 643,
+  "altura": 723
+ },
+ {
+  "arquivo": "smith-owl-2.webp",
+  "verbete": "owl",
+  "legenda": "Íbis-sagrado",
+  "largura": 661,
+  "altura": 670
+ },
+ {
+  "arquivo": "smith-owl-3.webp",
+  "verbete": "owl",
+  "legenda": "Mocho",
+  "largura": 568,
+  "altura": 505
+ },
+ {
+  "arquivo": "smith-owl-4.webp",
+  "verbete": "owl",
+  "legenda": "Mocho-galego (Athene meridionalis)",
+  "largura": 566,
+  "altura": 682
+ },
+ {
+  "arquivo": "smith-paint-1.webp",
+  "verbete": "paint",
+  "legenda": "Olho pintado com kohl, segundo pinturas antigas",
+  "largura": 262,
+  "altura": 108
+ },
+ {
+  "arquivo": "smith-palace-1.webp",
+  "verbete": "palace",
+  "legenda": "Planta do palácio de Salomão",
+  "largura": 699,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-palace-2.webp",
+  "verbete": "palace",
+  "legenda": "Cortes conjecturais da Casa da Floresta do Líbano",
+  "largura": 508,
+  "altura": 373
+ },
+ {
+  "arquivo": "smith-palestina-and-palestine-1.webp",
+  "verbete": "palestina-and-palestine",
+  "legenda": "Mapa da Palestina, com corte de Jafa às montanhas de Moabe",
+  "largura": 663,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-palestina-and-palestine-2.webp",
+  "verbete": "palestina-and-palestine",
+  "legenda": "Perfil da Terra Santa, do mar Morto ao monte Hermom",
+  "largura": 1000,
+  "altura": 257
+ },
+ {
+  "arquivo": "smith-palm-tree-1.webp",
+  "verbete": "palm-tree",
+  "legenda": "Tamareira",
+  "largura": 564,
+  "altura": 881
+ },
+ {
+  "arquivo": "smith-palm-tree-2.webp",
+  "verbete": "palm-tree",
+  "legenda": "Cacho de tâmaras",
+  "largura": 615,
+  "altura": 868
+ },
+ {
+  "arquivo": "smith-parthians-1.webp",
+  "verbete": "parthians",
+  "legenda": "Figura da Fama no arco de Takht-i-Bostan",
+  "largura": 631,
+  "altura": 635
+ },
+ {
+  "arquivo": "smith-parthians-2.webp",
+  "verbete": "parthians",
+  "legenda": "Ornamento do arco de Takht-i-Bostan",
+  "largura": 685,
+  "altura": 162
+ },
+ {
+  "arquivo": "smith-partridge-1.webp",
+  "verbete": "partridge",
+  "legenda": "Perdiz-do-deserto (Ammoperdix heyi)",
+  "largura": 621,
+  "altura": 532
+ },
+ {
+  "arquivo": "smith-partridge-2.webp",
+  "verbete": "partridge",
+  "legenda": "Perdiz (Caccabis saxatilis)",
+  "largura": 608,
+  "altura": 561
+ },
+ {
+  "arquivo": "smith-pelican-1.webp",
+  "verbete": "pelican",
+  "legenda": "Pelicano-branco",
+  "largura": 665,
+  "altura": 729
+ },
+ {
+  "arquivo": "smith-persepolis-1.webp",
+  "verbete": "persepolis",
+  "legenda": "Ruínas de Persépolis",
+  "largura": 760,
+  "altura": 395
+ },
+ {
+  "arquivo": "smith-persepolis-2.webp",
+  "verbete": "persepolis",
+  "legenda": "Túmulo de Dario, perto de Persépolis",
+  "largura": 760,
+  "altura": 933
+ },
+ {
+  "arquivo": "smith-persepolis-3.webp",
+  "verbete": "persepolis",
+  "legenda": "Cornija com ornamentos de lírio, em Persépolis",
+  "largura": 642,
+  "altura": 752
+ },
+ {
+  "arquivo": "smith-persepolis-4.webp",
+  "verbete": "persepolis",
+  "legenda": "Planta do palácio de Dario em Persépolis",
+  "largura": 760,
+  "altura": 571
+ },
+ {
+  "arquivo": "smith-persia-1.webp",
+  "verbete": "persia",
+  "legenda": "Vestes persas",
+  "largura": 760,
+  "altura": 894
+ },
+ {
+  "arquivo": "smith-persia-2.webp",
+  "verbete": "persia",
+  "legenda": "Guerreiros persas (de Persépolis)",
+  "largura": 717,
+  "altura": 437
+ },
+ {
+  "arquivo": "smith-plough-1.webp",
+  "verbete": "plough",
+  "legenda": "Arado e aguilhada usados na Ásia Menor",
+  "largura": 431,
+  "altura": 271
+ },
+ {
+  "arquivo": "smith-pomegranate-1.webp",
+  "verbete": "pomegranate",
+  "legenda": "Romã",
+  "largura": 591,
+  "altura": 769
+ },
+ {
+  "arquivo": "smith-poplar-1.webp",
+  "verbete": "poplar",
+  "legenda": "Estoraque (Styrax officinalis)",
+  "largura": 639,
+  "altura": 906
+ },
+ {
+  "arquivo": "smith-pottery-1.webp",
+  "verbete": "pottery",
+  "legenda": "Oleiros no Egito antigo",
+  "largura": 760,
+  "altura": 505
+ },
+ {
+  "arquivo": "smith-priest-1.webp",
+  "verbete": "priest",
+  "legenda": "Sacerdotes egípcios",
+  "largura": 760,
+  "altura": 705
+ },
+ {
+  "arquivo": "smith-priest-2.webp",
+  "verbete": "priest",
+  "legenda": "Veste do sumo sacerdote egípcio",
+  "largura": 418,
+  "altura": 691
+ },
+ {
+  "arquivo": "smith-ptolemaeus-or-ptolemy-1.webp",
+  "verbete": "ptolemaeus-or-ptolemy",
+  "legenda": "Moeda de Ptolomeu I, rei do Egito",
+  "largura": 645,
+  "altura": 335
+ },
+ {
+  "arquivo": "smith-ptolemaeus-or-ptolemy-2.webp",
+  "verbete": "ptolemaeus-or-ptolemy",
+  "legenda": "Moeda de Ptolomeu II",
+  "largura": 653,
+  "altura": 331
+ },
+ {
+  "arquivo": "smith-ptolemaeus-or-ptolemy-3.webp",
+  "verbete": "ptolemaeus-or-ptolemy",
+  "legenda": "Moeda de Ptolomeu III",
+  "largura": 652,
+  "altura": 313
+ },
+ {
+  "arquivo": "smith-ptolemaeus-or-ptolemy-4.webp",
+  "verbete": "ptolemaeus-or-ptolemy",
+  "legenda": "Moeda de Ptolomeu IV",
+  "largura": 672,
+  "altura": 327
+ },
+ {
+  "arquivo": "smith-ptolemaeus-or-ptolemy-5.webp",
+  "verbete": "ptolemaeus-or-ptolemy",
+  "legenda": "Moeda de Ptolomeu V",
+  "largura": 649,
+  "altura": 309
+ },
+ {
+  "arquivo": "smith-ptolemaeus-or-ptolemy-6.webp",
+  "verbete": "ptolemaeus-or-ptolemy",
+  "legenda": "Moeda de Ptolomeu VI",
+  "largura": 600,
+  "altura": 324
+ },
+ {
+  "arquivo": "smith-quails-1.webp",
+  "verbete": "quails",
+  "legenda": "Codorna",
+  "largura": 642,
+  "altura": 673
+ },
+ {
+  "arquivo": "smith-quails-2.webp",
+  "verbete": "quails",
+  "legenda": "Ganga (Pterocles)",
+  "largura": 628,
+  "altura": 520
+ },
+ {
+  "arquivo": "smith-quiver-1.webp",
+  "verbete": "quiver",
+  "legenda": "Guerreiro assírio com aljava",
+  "largura": 519,
+  "altura": 893
+ },
+ {
+  "arquivo": "smith-quiver-2.webp",
+  "verbete": "quiver",
+  "legenda": "Carro assírio com aljavas",
+  "largura": 673,
+  "altura": 746
+ },
+ {
+  "arquivo": "smith-rabbah-1.webp",
+  "verbete": "rabbah",
+  "legenda": "Amã, a antiga Rabá, vista do leste",
+  "largura": 760,
+  "altura": 466
+ },
+ {
+  "arquivo": "smith-rabbah-2.webp",
+  "verbete": "rabbah",
+  "legenda": "Moeda de Filadélfia (Rabá), com a tenda de Héracles",
+  "largura": 760,
+  "altura": 346
+ },
+ {
+  "arquivo": "smith-ram-1.webp",
+  "verbete": "ram",
+  "legenda": "Aríete assírio em ação contra uma muralha",
+  "largura": 760,
+  "altura": 832
+ },
+ {
+  "arquivo": "smith-red-sea-1.webp",
+  "verbete": "red-sea",
+  "legenda": "Barcos em Baçorá, semelhantes aos do mar Vermelho",
+  "largura": 760,
+  "altura": 340
+ },
+ {
+  "arquivo": "smith-reed-1.webp",
+  "verbete": "reed",
+  "legenda": "Papiro",
+  "largura": 672,
+  "altura": 1114
+ },
+ {
+  "arquivo": "smith-reed-2.webp",
+  "verbete": "reed",
+  "legenda": "Cana (Arundo donax)",
+  "largura": 657,
+  "altura": 933
+ },
+ {
+  "arquivo": "smith-reed-3.webp",
+  "verbete": "reed",
+  "legenda": "Capim-cheiroso (Andropogon schoenanthus)",
+  "largura": 660,
+  "altura": 907
+ },
+ {
+  "arquivo": "smith-rhodes-1.webp",
+  "verbete": "rhodes",
+  "legenda": "Moeda de Rodes, com a rosa",
+  "largura": 274,
+  "altura": 250
+ },
+ {
+  "arquivo": "smith-rhodes-2.webp",
+  "verbete": "rhodes",
+  "legenda": "Moeda de Rodes, com a cabeça do Sol",
+  "largura": 290,
+  "altura": 261
+ },
+ {
+  "arquivo": "smith-ring-1.webp",
+  "verbete": "ring",
+  "legenda": "Anéis egípcios",
+  "largura": 576,
+  "altura": 183
+ },
+ {
+  "arquivo": "smith-roe-roebuck-1.webp",
+  "verbete": "roe-roebuck",
+  "legenda": "Gazela-da-arábia",
+  "largura": 561,
+  "altura": 406
+ },
+ {
+  "arquivo": "smith-samaria-1.webp",
+  "verbete": "samaria",
+  "legenda": "Sebastiyeh, a antiga Samaria",
+  "largura": 760,
+  "altura": 247
+ },
+ {
+  "arquivo": "smith-sandal-1.webp",
+  "verbete": "sandal",
+  "legenda": "Sandálias assírias",
+  "largura": 543,
+  "altura": 444
+ },
+ {
+  "arquivo": "smith-sandal-2.webp",
+  "verbete": "sandal",
+  "legenda": "Sandálias egípcias",
+  "largura": 632,
+  "altura": 477
+ },
+ {
+  "arquivo": "smith-sardis-1.webp",
+  "verbete": "sardis",
+  "legenda": "Ruínas de Sardes",
+  "largura": 760,
+  "altura": 573
+ },
+ {
+  "arquivo": "smith-satyr-1.webp",
+  "verbete": "satyr",
+  "legenda": "Cinocéfalo (babuíno sagrado), dos monumentos egípcios",
+  "largura": 591,
+  "altura": 586
+ },
+ {
+  "arquivo": "smith-scorpion-1.webp",
+  "verbete": "scorpion",
+  "legenda": "Escorpião",
+  "largura": 661,
+  "altura": 582
+ },
+ {
+  "arquivo": "smith-sea-molten-1.webp",
+  "verbete": "sea-molten",
+  "legenda": "Reconstituição hipotética do mar de bronze",
+  "largura": 693,
+  "altura": 322
+ },
+ {
+  "arquivo": "smith-sea-the-salt-1.webp",
+  "verbete": "sea-the-salt",
+  "legenda": "O mar Morto visto de Ain Jidy (En-Gedi), olhando para o sul",
+  "largura": 1000,
+  "altura": 597
+ },
+ {
+  "arquivo": "smith-sea-the-salt-2.webp",
+  "verbete": "sea-the-salt",
+  "legenda": "O mar Morto visto das alturas de Massada, com a península de Lisan",
+  "largura": 1000,
+  "altura": 493
+ },
+ {
+  "arquivo": "smith-sea-the-salt-3.webp",
+  "verbete": "sea-the-salt",
+  "legenda": "Mapa e corte do mar Morto",
+  "largura": 1000,
+  "altura": 1045
+ },
+ {
+  "arquivo": "smith-sennacherib-or-sennacherib-1.webp",
+  "verbete": "sennacherib-or-sennacherib",
+  "legenda": "Senaqueribe em seu trono diante de Laquis",
+  "largura": 514,
+  "altura": 1030
+ },
+ {
+  "arquivo": "smith-serpent-1.webp",
+  "verbete": "serpent",
+  "legenda": "Encantadores de serpentes",
+  "largura": 622,
+  "altura": 637
+ },
+ {
+  "arquivo": "smith-serpent-2.webp",
+  "verbete": "serpent",
+  "legenda": "Naja, símbolo egípcio da imortalidade",
+  "largura": 417,
+  "altura": 572
+ },
+ {
+  "arquivo": "smith-serpent-3.webp",
+  "verbete": "serpent",
+  "legenda": "O globo alado com serpentes, símbolo sagrado egípcio",
+  "largura": 642,
+  "altura": 437
+ },
+ {
+  "arquivo": "smith-serpent-4.webp",
+  "verbete": "serpent",
+  "legenda": "Cerasta, a víbora-de-chifres, dos monumentos egípcios",
+  "largura": 552,
+  "altura": 150
+ },
+ {
+  "arquivo": "smith-serpent-5.webp",
+  "verbete": "serpent",
+  "legenda": "Víbora comum (Vipera berus)",
+  "largura": 657,
+  "altura": 443
+ },
+ {
+  "arquivo": "smith-shechem-1.webp",
+  "verbete": "shechem",
+  "legenda": "O vale e a cidade de Nablus, a antiga Siquém",
+  "largura": 760,
+  "altura": 363
+ },
+ {
+  "arquivo": "smith-sheep-1.webp",
+  "verbete": "sheep",
+  "legenda": "Carneiro de cauda larga",
+  "largura": 636,
+  "altura": 630
+ },
+ {
+  "arquivo": "smith-sheep-2.webp",
+  "verbete": "sheep",
+  "legenda": "Aprisco",
+  "largura": 760,
+  "altura": 370
+ },
+ {
+  "arquivo": "smith-shewbread-1.webp",
+  "verbete": "shewbread",
+  "legenda": "A mesa dos pães da proposição, do Arco de Tito",
+  "largura": 760,
+  "altura": 584
+ },
+ {
+  "arquivo": "smith-shield-1.webp",
+  "verbete": "shield",
+  "legenda": "Escudo egípcio",
+  "largura": 223,
+  "altura": 379
+ },
+ {
+  "arquivo": "smith-ship-1.webp",
+  "verbete": "ship",
+  "legenda": "Barco no Nilo",
+  "largura": 551,
+  "altura": 359
+ },
+ {
+  "arquivo": "smith-ship-2.webp",
+  "verbete": "ship",
+  "legenda": "Navio antigo, de uma pintura de Pompeia",
+  "largura": 606,
+  "altura": 496
+ },
+ {
+  "arquivo": "smith-shishak-1.webp",
+  "verbete": "shishak",
+  "legenda": "O nome de Sisaque em hieróglifos",
+  "largura": 316,
+  "altura": 423
+ },
+ {
+  "arquivo": "smith-shittah-tree-shittim-1.webp",
+  "verbete": "shittah-tree-shittim",
+  "legenda": "Acácia (Acacia seyal)",
+  "largura": 594,
+  "altura": 958
+ },
+ {
+  "arquivo": "smith-shushan-or-susa-1.webp",
+  "verbete": "shushan-or-susa",
+  "legenda": "Planta do grande salão de Xerxes em Persépolis, semelhante ao de Susã",
+  "largura": 760,
+  "altura": 709
+ },
+ {
+  "arquivo": "smith-shushan-or-susa-2.webp",
+  "verbete": "shushan-or-susa",
+  "legenda": "Reconstituição de um capitel de Susã",
+  "largura": 329,
+  "altura": 989
+ },
+ {
+  "arquivo": "smith-shushan-or-susa-3.webp",
+  "verbete": "shushan-or-susa",
+  "legenda": "Planta das ruínas de Susã",
+  "largura": 760,
+  "altura": 867
+ },
+ {
+  "arquivo": "smith-siloam-1.webp",
+  "verbete": "siloam",
+  "legenda": "O tanque de Siloé",
+  "largura": 760,
+  "altura": 977
+ },
+ {
+  "arquivo": "smith-siloam-2.webp",
+  "verbete": "siloam",
+  "legenda": "A aldeia de Siloé e o vale do Cedrom",
+  "largura": 760,
+  "altura": 464
+ },
+ {
+  "arquivo": "smith-sling-1.webp",
+  "verbete": "sling",
+  "legenda": "Fundeiros egípcios",
+  "largura": 625,
+  "altura": 559
+ },
+ {
+  "arquivo": "smith-smyrna-1.webp",
+  "verbete": "smyrna",
+  "legenda": "O castelo e o porto de Esmirna",
+  "largura": 760,
+  "altura": 393
+ },
+ {
+  "arquivo": "smith-sparrow-1.webp",
+  "verbete": "sparrow",
+  "legenda": "Melro-azul (Petrocossyphus cyaneus)",
+  "largura": 648,
+  "altura": 655
+ },
+ {
+  "arquivo": "smith-spice-spices-1.webp",
+  "verbete": "spice-spices",
+  "legenda": "Astrágalo (Astragalus tragacantha)",
+  "largura": 611,
+  "altura": 854
+ },
+ {
+  "arquivo": "smith-spikenard-1.webp",
+  "verbete": "spikenard",
+  "legenda": "Nardo",
+  "largura": 668,
+  "altura": 777
+ },
+ {
+  "arquivo": "smith-standards-1.webp",
+  "verbete": "standards",
+  "legenda": "Estandartes egípcios",
+  "largura": 483,
+  "altura": 747
+ },
+ {
+  "arquivo": "smith-standards-2.webp",
+  "verbete": "standards",
+  "legenda": "Estandartes romanos",
+  "largura": 403,
+  "altura": 419
+ },
+ {
+  "arquivo": "smith-stork-1.webp",
+  "verbete": "stork",
+  "legenda": "Cegonha-branca",
+  "largura": 630,
+  "altura": 830
+ },
+ {
+  "arquivo": "smith-swine-1.webp",
+  "verbete": "swine",
+  "legenda": "Javali",
+  "largura": 668,
+  "altura": 452
+ },
+ {
+  "arquivo": "smith-sword-1.webp",
+  "verbete": "sword",
+  "legenda": "Espada persa",
+  "largura": 575,
+  "altura": 539
+ },
+ {
+  "arquivo": "smith-sword-2.webp",
+  "verbete": "sword",
+  "legenda": "Espada egípcia",
+  "largura": 487,
+  "altura": 471
+ },
+ {
+  "arquivo": "smith-sycamine-tree-1.webp",
+  "verbete": "sycamine-tree",
+  "legenda": "Amoreira-preta (Morus nigra)",
+  "largura": 683,
+  "altura": 858
+ },
+ {
+  "arquivo": "smith-sycamore-1.webp",
+  "verbete": "sycamore",
+  "legenda": "Sicômoro (Ficus sycomorus)",
+  "largura": 654,
+  "altura": 1139
+ },
+ {
+  "arquivo": "smith-tabernacle-1.webp",
+  "verbete": "tabernacle",
+  "legenda": "O tabernáculo reconstituído, visto do sudeste",
+  "largura": 760,
+  "altura": 401
+ },
+ {
+  "arquivo": "smith-tabernacle-2.webp",
+  "verbete": "tabernacle",
+  "legenda": "Planta do pátio do tabernáculo",
+  "largura": 589,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-tabernacle-3.webp",
+  "verbete": "tabernacle",
+  "legenda": "Diagrama das dimensões do tabernáculo, em corte",
+  "largura": 639,
+  "altura": 475
+ },
+ {
+  "arquivo": "smith-tabernacle-4.webp",
+  "verbete": "tabernacle",
+  "legenda": "Planta do tabernáculo, metade coberta pelas cortinas",
+  "largura": 458,
+  "altura": 867
+ },
+ {
+  "arquivo": "smith-tabor-1.webp",
+  "verbete": "tabor",
+  "legenda": "O monte Tabor visto do sudoeste",
+  "largura": 760,
+  "altura": 504
+ },
+ {
+  "arquivo": "smith-tadmor-1.webp",
+  "verbete": "tadmor",
+  "legenda": "Ruínas de Tadmor, ou Palmira",
+  "largura": 760,
+  "altura": 536
+ },
+ {
+  "arquivo": "smith-tares-1.webp",
+  "verbete": "tares",
+  "legenda": "Joio (Lolium temulentum)",
+  "largura": 729,
+  "altura": 1075
+ },
+ {
+  "arquivo": "smith-tarsus-1.webp",
+  "verbete": "tarsus",
+  "legenda": "Moeda de Tarso",
+  "largura": 612,
+  "altura": 320
+ },
+ {
+  "arquivo": "smith-tarsus-2.webp",
+  "verbete": "tarsus",
+  "legenda": "Tarso",
+  "largura": 760,
+  "altura": 391
+ },
+ {
+  "arquivo": "smith-temple-1.webp",
+  "verbete": "temple",
+  "legenda": "Planta do templo de Salomão",
+  "largura": 444,
+  "altura": 772
+ },
+ {
+  "arquivo": "smith-temple-2.webp",
+  "verbete": "temple",
+  "legenda": "Planta do templo de Herodes, reconstituído",
+  "largura": 1000,
+  "altura": 960
+ },
+ {
+  "arquivo": "smith-temple-3.webp",
+  "verbete": "temple",
+  "legenda": "Capitel de coluna no vestíbulo da entrada sul do templo de Herodes",
+  "largura": 588,
+  "altura": 489
+ },
+ {
+  "arquivo": "smith-tent-1.webp",
+  "verbete": "tent",
+  "legenda": "Tenda árabe",
+  "largura": 760,
+  "altura": 333
+ },
+ {
+  "arquivo": "smith-thebes-1.webp",
+  "verbete": "thebes",
+  "legenda": "Porta esculpida em Karnak, Tebas",
+  "largura": 449,
+  "altura": 665
+ },
+ {
+  "arquivo": "smith-thebes-2.webp",
+  "verbete": "thebes",
+  "legenda": "Figura de Ramsés II",
+  "largura": 252,
+  "altura": 662
+ },
+ {
+  "arquivo": "smith-thebes-3.webp",
+  "verbete": "thebes",
+  "legenda": "Planta do Memnônio, em Tebas",
+  "largura": 283,
+  "altura": 743
+ },
+ {
+  "arquivo": "smith-thessalonica-1.webp",
+  "verbete": "thessalonica",
+  "legenda": "Tessalônica",
+  "largura": 760,
+  "altura": 360
+ },
+ {
+  "arquivo": "smith-thessalonica-2.webp",
+  "verbete": "thessalonica",
+  "legenda": "Moeda de Tessalônica",
+  "largura": 594,
+  "altura": 258
+ },
+ {
+  "arquivo": "smith-thorns-1.webp",
+  "verbete": "thorns",
+  "legenda": "Espinheiro (Lycium europaeum)",
+  "largura": 609,
+  "altura": 1100
+ },
+ {
+  "arquivo": "smith-thorns-2.webp",
+  "verbete": "thorns",
+  "legenda": "Abrolho (Tribulus terrestris)",
+  "largura": 760,
+  "altura": 433
+ },
+ {
+  "arquivo": "smith-throne-1.webp",
+  "verbete": "throne",
+  "legenda": "Trono assírio",
+  "largura": 651,
+  "altura": 716
+ },
+ {
+  "arquivo": "smith-thyatira-1.webp",
+  "verbete": "thyatira",
+  "legenda": "Tiatira",
+  "largura": 760,
+  "altura": 389
+ },
+ {
+  "arquivo": "smith-thyine-wood-1.webp",
+  "verbete": "thyine-wood",
+  "legenda": "Tuia (Thuya articulata)",
+  "largura": 736,
+  "altura": 913
+ },
+ {
+  "arquivo": "smith-tiberias-1.webp",
+  "verbete": "tiberias",
+  "legenda": "A cidade e o lago de Tiberíades",
+  "largura": 760,
+  "altura": 306
+ },
+ {
+  "arquivo": "smith-tiberius-1.webp",
+  "verbete": "tiberius",
+  "legenda": "Moeda de Tibério",
+  "largura": 246,
+  "altura": 217
+ },
+ {
+  "arquivo": "smith-timbrel-tabret-1.webp",
+  "verbete": "timbrel-tabret",
+  "legenda": "Tamborim egípcio",
+  "largura": 555,
+  "altura": 361
+ },
+ {
+  "arquivo": "smith-tomb-1.webp",
+  "verbete": "tomb",
+  "legenda": "O chamado túmulo de Zacarias, em Jerusalém",
+  "largura": 642,
+  "altura": 808
+ },
+ {
+  "arquivo": "smith-tomb-2.webp",
+  "verbete": "tomb",
+  "legenda": "Fachada dos Túmulos dos Juízes",
+  "largura": 608,
+  "altura": 434
+ },
+ {
+  "arquivo": "smith-tomb-3.webp",
+  "verbete": "tomb",
+  "legenda": "Diagrama de um sepulcro judaico",
+  "largura": 440,
+  "altura": 457
+ },
+ {
+  "arquivo": "smith-tomb-4.webp",
+  "verbete": "tomb",
+  "legenda": "Planta dos Túmulos dos Profetas",
+  "largura": 760,
+  "altura": 655
+ },
+ {
+  "arquivo": "smith-tomb-5.webp",
+  "verbete": "tomb",
+  "legenda": "Canto do túmulo de Absalão",
+  "largura": 621,
+  "altura": 959
+ },
+ {
+  "arquivo": "smith-tomb-6.webp",
+  "verbete": "tomb",
+  "legenda": "Planta do Túmulo de São Tiago",
+  "largura": 613,
+  "altura": 558
+ },
+ {
+  "arquivo": "smith-tomb-7.webp",
+  "verbete": "tomb",
+  "legenda": "Fachada dos Túmulos dos Reis (que o Smith atribui a Herodes)",
+  "largura": 672,
+  "altura": 553
+ },
+ {
+  "arquivo": "smith-tomb-8.webp",
+  "verbete": "tomb",
+  "legenda": "Planta dos Túmulos dos Reis",
+  "largura": 760,
+  "altura": 545
+ },
+ {
+  "arquivo": "smith-tortoise-1.webp",
+  "verbete": "tortoise",
+  "legenda": "Lagarto-monitor (Psammosaurus scincus)",
+  "largura": 693,
+  "altura": 654
+ },
+ {
+  "arquivo": "smith-tryphon-1.webp",
+  "verbete": "tryphon",
+  "legenda": "Moeda de Trifão",
+  "largura": 528,
+  "altura": 232
+ },
+ {
+  "arquivo": "smith-turpentine-tree-1.webp",
+  "verbete": "turpentine-tree",
+  "legenda": "Terebinto (Pistacia terebinthus)",
+  "largura": 662,
+  "altura": 825
+ },
+ {
+  "arquivo": "smith-turtle-turtledove-1.webp",
+  "verbete": "turtle-turtledove",
+  "legenda": "Rola (Turtur aegyptiacus)",
+  "largura": 618,
+  "altura": 730
+ },
+ {
+  "arquivo": "smith-tyre-1.webp",
+  "verbete": "tyre",
+  "legenda": "Moeda de Tiro",
+  "largura": 657,
+  "altura": 347
+ },
+ {
+  "arquivo": "smith-tyre-2.webp",
+  "verbete": "tyre",
+  "legenda": "Ruínas de Tiro",
+  "largura": 760,
+  "altura": 297
+ },
+ {
+  "arquivo": "smith-ur-1.webp",
+  "verbete": "ur",
+  "legenda": "Ruínas do templo de Mugheir, provável Ur",
+  "largura": 760,
+  "altura": 494
+ },
+ {
+  "arquivo": "smith-vine-1.webp",
+  "verbete": "vine",
+  "legenda": "Vinha no Egito antigo",
+  "largura": 483,
+  "altura": 459
+ },
+ {
+  "arquivo": "smith-vulgate-the-1.webp",
+  "verbete": "vulgate-the",
+  "legenda": "Manuscrito latino do Evangelho de Mateus (Museu Britânico)",
+  "largura": 760,
+  "altura": 452
+ },
+ {
+  "arquivo": "smith-weaving-1.webp",
+  "verbete": "weaving",
+  "legenda": "Tear egípcio",
+  "largura": 760,
+  "altura": 590
+ },
+ {
+  "arquivo": "smith-well-1.webp",
+  "verbete": "well",
+  "legenda": "Aparelho egípcio de tirar água (shaduf)",
+  "largura": 659,
+  "altura": 647
+ },
+ {
+  "arquivo": "smith-wheat-1.webp",
+  "verbete": "wheat",
+  "legenda": "Trigo egípcio",
+  "largura": 423,
+  "altura": 1150
+ },
+ {
+  "arquivo": "smith-winepress-1.webp",
+  "verbete": "winepress",
+  "legenda": "Lagar egípcio",
+  "largura": 550,
+  "altura": 629
+ },
+ {
+  "arquivo": "smith-writing-1.webp",
+  "verbete": "writing",
+  "legenda": "Materiais de escrita antigos",
+  "largura": 510,
+  "altura": 448
+ },
+ {
+  "arquivo": "smith-zidon-or-sidon-1.webp",
+  "verbete": "zidon-or-sidon",
+  "legenda": "Moeda de Sidom",
+  "largura": 660,
+  "altura": 330
+ },
+ {
+  "arquivo": "smith-zidon-or-sidon-2.webp",
+  "verbete": "zidon-or-sidon",
+  "legenda": "Saída, a antiga Sidom",
+  "largura": 760,
+  "altura": 526
+ },
+ {
+  "arquivo": "smith-zion-1.webp",
+  "verbete": "zion",
+  "legenda": "Planta de Jerusalém, com o monte Sião",
+  "largura": 1000,
+  "altura": 698
+ }
+]

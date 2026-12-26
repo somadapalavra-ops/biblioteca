@@ -22,9 +22,9 @@ Cada obra traz o texto original em inglês e as traduções, capítulo por capí
 
 Traduções para português e espanhol, feitas aos poucos (um trecho por noite), dos comentários clássicos de **Matthew Poole**, **John Gill** e **Albert Barnes**, que nunca foram publicados nessas línguas. Pasta `comentarios/<autor>/<língua>/<livro>.json`, versículo por versículo. Versículos já traduzidos: Poole 20679, Gill 23918, Barnes 5439.
 
-## Léxico grego e hebraico (em tradução)
+## Léxico grego e hebraico (completo)
 
-Tradução do léxico do [STEPBible](https://www.stepbible.org) (Tyndale House, Cambridge; CC BY 4.0), com os sentidos numerados de cada palavra, organizada pelos números de Strong. Pasta `lexico/<língua>/lexico.json`. Verbetes já traduzidos: 16973.
+Tradução do léxico do [STEPBible](https://www.stepbible.org) (Tyndale House, Cambridge; CC BY 4.0), com os sentidos numerados de cada palavra, organizada pelos números de Strong. Pasta `lexico/<língua>/lexico.json`. Verbetes traduzidos: 16973.
 
 ## Dicionários bíblicos
 
@@ -34,6 +34,10 @@ Tradução do léxico do [STEPBible](https://www.stepbible.org) (Tyndale House, 
 | William Smith, *Bible Dictionary* (1863) | 4561 (completo) | [dicionarios/smith](dicionarios/smith/) |
 
 Um arquivo Markdown por letra (`pt/A.md`, `en/A.md`…) e um JSON com todos os verbetes (`pt/easton.pt.json`, `pt/smith.pt.json`). As referências bíblicas aparecem com os nomes dos livros em português.
+
+Gravuras antigas dos dicionários, em domínio público, com legenda em português: Easton 215, Smith 439 (pastas `gravuras/`, com a lista em `gravuras.json`).
+
+Também há trechos avulsos (arquivos `trechos.<língua>.json`): Philip Schaff, *A Dictionary of the Bible* (1880), 106 verbetes em português e 106 em espanhol; significados de nomes de Hitchcock (1869); e verbetes de Easton (170) e Smith (169) em espanhol.
 
 ## Como usar
 
